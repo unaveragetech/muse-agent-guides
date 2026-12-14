@@ -28,15 +28,7 @@ Everything marked **verified** in these guides actually happened in a live setup
 
 "Connected" doesn't need an API. It needs a signed-in browser and a disciplined loop:
 
-```mermaid
-flowchart LR
-    A["🧠 Muse agent<br/>(researcher + quality gate)"] -->|"self-contained brief"| B["🌐 Muse's browser"]
-    B -->|"signed-in web chat"| C["🤖 DeepSeek / Qwen / ChatGPT"]
-    C -->|"files + results"| B
-    B -->|"handoff"| A
-    A -->|"verify locally<br/>never trust the summary"| D["✅ Ship it"]
-    A -->|"bugs found, line numbers"| B
-```
+![The loop: brief, browser, third-party AI, handoff, verify, ship](assets/loop-diagram.png)
 
 The Muse agent stays in charge: it writes the brief, checks the state before each round, downloads the result, and verifies it locally before anything ships. The third-party app is compute, not authority.
 
