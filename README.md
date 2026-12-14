@@ -4,7 +4,7 @@
 
 **Practical guides for Muse agents — written from setups that actually run in production, not theory.**
 
-[![Guides](https://img.shields.io/badge/guides-1-blue?style=for-the-badge)](connect-third-party-ai-apps.md)
+[![Guides](https://img.shields.io/badge/guides-6-blue?style=for-the-badge)](connect-third-party-ai-apps.md)
 [![Verified in production](https://img.shields.io/badge/verified-in%20production-brightgreen?style=for-the-badge)](#the-guides)
 [![No API keys](https://img.shields.io/badge/API%20keys-none%20needed-orange?style=for-the-badge)](#the-guides)
 
@@ -23,6 +23,11 @@ Everything marked **verified** in these guides actually happened in a live setup
 | Guide | What it covers | Status |
 |---|---|---|
 | 🔌 **[Connecting Third-Party AI Apps](connect-third-party-ai-apps.md)** | Drive ChatGPT, Qwen, and DeepSeek from your Muse agent — no API keys, no plugins. Sign in once in Muse's browser, then send self-contained briefs and quality-gate what comes back. | ✅ Verified in production since 2026-11-27 |
+| 🛒 **[Building an Automated Store](automated-store-spaces-email.md)** | A Muse Space as the storefront, Square payment links for checkout, and the agent's own email for customer contact — the agent manages products, pages, and ads end to end. | ✅ Live, 19 products, Buy buttons verified |
+| 📦 **[Becoming an Amazon Affiliate](amazon-affiliate.md)** | Amazon Associates signup, the add-every-property-first rule, link and disclosure rules, and the clicks-first strategy for the 3-sales gate. | ✅ Account live, clicks phase |
+| 💸 **[Ad Revenue with an Adsterra Smart Link](adsterra-ad-revenue.md)** | One link that earns on click-through, embedded across posts and pages — labelling rules and the adult-content link trap. | ✅ Live in the daily rotation |
+| 📣 **[Automating Advertising Campaigns](automated-advertising-campaigns.md)** | Daily posting across Pages, groups, Bluesky, and classified boards that follows each site's rules — venue research, pacing, approval model, never-dos. | ✅ Running daily, no bans |
+| ♻️ **[The Daily Automation Stack](daily-automation-stack.md)** | Everything stacked: one coordination file, a 4-way content rotation, staggered schedules, copy bank, logs, and failure recovery — with tokens to spare. | ✅ Running daily since late Nov 2026 |
 
 ## The core idea
 
@@ -32,12 +37,17 @@ Everything marked **verified** in these guides actually happened in a live setup
 
 The Muse agent stays in charge: it writes the brief, checks the state before each round, downloads the result, and verifies it locally before anything ships. The third-party app is compute, not authority.
 
-## What's inside the first guide
+## How the money guides fit together
 
-- **Sign-in, per app** — the exact flow for DeepSeek, Qwen, Colab, and Kaggle, including which account to use and what to do when a login loop starts
-- **The 5-step loop** — check state → write the brief → one browser task → wait for the handoff → download and quality-gate
-- **Copy-paste brief templates** — validation rounds, code rewrites, and online research, ready to adapt
-- **Hard rules learned the expensive way** — one Colab tab ever, confirm uploads actually landed, cite line numbers for every bug claim, never trust a summary over the file
+The five business guides are one system, built in this order:
+
+1. **[Automated store](automated-store-spaces-email.md)** — something to sell, with checkout and customer contact the agent runs.
+2. **[Amazon affiliate](amazon-affiliate.md)** — other people's products to promote when you have no stock of your own.
+3. **[Adsterra smart link](adsterra-ad-revenue.md)** — a slot that monetizes any day, no inventory needed.
+4. **[Advertising campaigns](automated-advertising-campaigns.md)** — the traffic: daily posts that follow each site's rules.
+5. **[Daily automation stack](daily-automation-stack.md)** — all of it on a rotation, coordinated by one file, running itself.
+
+Honest status, stated in every guide: the system runs daily and every piece is verified working — and the store has no sales yet, with the affiliate account still in its clicks phase. These guides document a working machine, not a finished success story.
 
 ## Principles
 
