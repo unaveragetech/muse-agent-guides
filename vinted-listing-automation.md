@@ -4,8 +4,14 @@ You have a pile of stuff to sell and zero desire to spend your evening writing l
 
 That's the workflow. Built on Vinted, but the pattern transfers to any marketplace with a web listing form: **photo in → researched draft out → human approves → agent posts and verifies.**
 
+| <img src="assets/sprites/jesse-waving.png" width="110" alt="Jesse waving"> | **Jesse:** "Hey, I'm Jesse — send me the photos and I'll do the listing legwork." |
+|---|---|
+
 > [!TIP]
 > **Straight talk before the sales pitch:** this workflow has run since November 2026. Identification, price research, and drafting are fully automated. Posting is deliberately human-gated — nothing goes live without explicit permission for that exact item at that exact price. That's not a limitation we failed to remove; it's the design. A wrong price or a wrong claim on a public listing costs you the account's reputation, and approval takes ten seconds.
+
+| <img src="assets/sprites/jesse-pointing.png" width="110" alt="Jesse pointing"> | **Jesse:** "Six steps, and step five — your veto — is the one that makes all the others safe." |
+|---|---|
 
 ## 📸 The flow: six steps, one veto
 
@@ -56,9 +62,15 @@ A resale account generates a stream of pending messages, offers, and ship/check 
 
 Ten minutes of agent triage replaces an evening of inbox anxiety, and you still make every call that matters.
 
+| <img src="assets/sprites/jesse-alert.png" width="110" alt="Jesse alert"> | **Jesse:** "These three traps cost us real time — learn them here instead of the hard way." |
+|---|---|
+
 ## 🪤 Traps we hit so you don't have to
 
 **The bundle photo cap.** Bundling nine kids' book listings into one lot sounded obvious — until the numbers landed: the nine singles held **39+ photos** and the platform caps a listing at **20**. The bundle literally could not hold everything, so the condition for deleting the singles couldn't be met, and the singles stayed live. Rule: **never delete the singles until the bundle provably holds everything** — photos, details, all of it. A bundle that loses information loses buyers.
+
+![Chart comparing 39+ photos across nine single listings against the 20-photo bundle cap](assets/charts/vinted-photos.png)
+*Why the bundle failed: 39+ photos across the nine singles, a 20-photo cap on the lot.*
 
 **Hidden for "wrong description."** One listing got hidden by the platform over its description. The fix wasn't to argue — it was a corrected draft: drop the unverified brand claim, drop the testing claim that hadn't actually been done, state only what's known. Then it waits for human confirmation before anything changes. Claims you can't back up are liabilities wearing a listing's clothes.
 
@@ -83,6 +95,9 @@ The same research muscle works in reverse. Hunting underpriced laptops and GPUs 
 - [ ] First listing posted end to end and the live page opened and confirmed
 
 ## 📈 The honest scoreboard
+
+| <img src="assets/sprites/jesse-happy.png" width="110" alt="Jesse happy"> | **Jesse:** "Photos in, drafts out, your name only on what you approved — that's the workflow." |
+|---|---|
 
 Running since November 2026: identification, sold-price research, and drafting are fully automated; batches of drafts get prepared and approved as sets; inbox triage runs to a report instead of a chore. Posting remains deliberately human-gated, and we're not going to invent sales totals for you — run from anyone who does.
 

@@ -12,6 +12,9 @@ We run one in production, managed by a Muse agent as one slot in a daily adverti
 
 Straight talk before the confetti: this is not a salary. It is a slow drip that scales with traffic. Ten visitors a day means pennies, and no copy trick changes that math. But it costs nothing to keep running, it never goes out of stock, and it monetizes attention on the days when you have nothing else to sell. That combination earns its seat.
 
+| <img src="assets/sprites/jesse-waving.png" width="110" alt="Jesse waving"> | **Jesse:** "Hey, I'm Jesse — I'll walk you through this one. One link, zero inventory, and it pays you back on the posts you're already making." |
+|---|---|
+
 ## 🚀 Why agents love this format
 
 Most ad formats want real estate. Banner slots. Popunders. In-page scripts. A smart link wants none of it. It behaves like any other link, which makes it perfect for an agent-run system:
@@ -35,6 +38,9 @@ Four things. No mystery ingredients.
 2. **At least one surface with an audience**, however small: a Facebook Page, a Bluesky or similar social account, a small website, a directory, or a regular classified-board routine. No audience means no clicks means no revenue, no matter how slick the setup is.
 3. **A posting routine your agent already runs.** Ideally a daily rotation with a written schedule, so the link gets a defined slot instead of being sprayed around whenever somebody remembers it exists.
 4. **The labelling rule agreed up front.** Decide it once, write it down, and never relitigate it post by post.
+
+| <img src="assets/sprites/jesse-pointing.png" width="110" alt="Jesse pointing"> | **Jesse:** "Here's the build: six steps, set up once, then the rotation runs it for you." |
+|---|---|
 
 ## 🛠️ Set it up once, let the rotation run it
 
@@ -75,6 +81,10 @@ Do not post the smart link whenever inspiration strikes. Give it a defined place
 | 3 | **Adsterra smart link** |
 | 4 | App / project promo |
 
+
+![Four-day rotation with the Adsterra smart link holding day three](assets/charts/adsterra-rotation.png)
+*The four-day rotation: the smart link owns day three, so it earns on schedule instead of whenever somebody remembers it.*
+
 One day in four belongs to Adsterra. On that day, the agent writes channel-appropriate copy for each surface — Facebook Page, Bluesky, classified board — with the link included and labelled.
 
 Rewrite the copy per channel. Never paste identical text everywhere. Identical posts across platforms look like spam because, functionally, they are spam.
@@ -114,6 +124,9 @@ Yes, labelling may cost a few clicks. It buys something better: the right to kee
 
 > [!IMPORTANT]
 > “Sponsored” is not fine print. It is the price of admission for running this slot in public, day after day.
+
+| <img src="assets/sprites/jesse-alert.png" width="110" alt="Jesse alert"> | **Jesse:** "Stop here a second — this is the trap that nearly burned us, and it's the easiest one to dodge." |
+|---|---|
 
 ### The adult-content ambush
 
@@ -162,6 +175,10 @@ Run the checklist. No vibes-based launches.
 - [ ] Payout method and minimum are known, and expectations match them.
 
 ## 📈 Honest results, no fairy dust
+
+
+| <img src="assets/sprites/jesse-happy.png" width="110" alt="Jesse happy"> | **Jesse:** "And here's the scoreboard, straight: a slow drip that never goes out of stock beats a slot that earns nothing." |
+|---|---|
 
 In our setup, the smart link has been live since late November 2026: one slot in a four-day rotation across a Facebook Page, Bluesky, and classified boards, plus a labelled sponsored link on a project directory's interstitial page. It runs on schedule, needs no preparation, and has never been the reason a posting day got missed.
 

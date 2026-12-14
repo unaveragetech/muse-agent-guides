@@ -17,6 +17,9 @@ The whole system runs on one idea:
 
 Your agent posts through the real browser, signed in as you, using the site's own composer, at human pace, with copy rewritten for every channel. Yes, it's slower than an API blast. That's exactly why the accounts are still alive — and alive accounts compound.
 
+| <img src="assets/sprites/jesse-waving.png" width="110" alt="Jesse waving"> | **Jesse:** "I'm Jesse, and this is the playbook that keeps every account alive — stick with me and yours will too." |
+|---|---|
+
 ## 🎒 What you need before the first post
 
 Six things, set up once, and the machine runs itself:
@@ -27,6 +30,9 @@ Six things, set up once, and the machine runs itself:
 4. **A posting log.** Every attempt gets a line: date, time, venue, offer, public URL, verified or not. Pacing, rotation, and failure recovery all run off this file.
 5. **A copy bank.** Several hooks per offer, written in advance, so no two posts ever read the same.
 6. **Human posting times.** Morning, afternoon, evening. A post landing at 2–3am every single night is a pattern no human produces — and spam systems know it.
+
+| <img src="assets/sprites/jesse-pointing.png" width="110" alt="Jesse pointing"> | **Jesse:** "Start here, not with the posting — the rules research is the whole game, everything after it is mechanics." |
+|---|---|
 
 ## 🗺️ Step 1: Read the rules before you post — this is the whole game
 
@@ -85,6 +91,10 @@ Free classified boards are a separate channel with separate rules, and they're q
 
 ## 🗓️ Step 5: A cadence that runs forever
 
+
+![Weekly posting cadence by channel](assets/charts/campaigns-cadence.png)
+*The weekly rhythm: daily anchors, a rest day for Threads, a lighter touch on Instagram — a cadence that runs forever.*
+
 A schedule you can hold every day beats a burst you abandon in a week. Here's the one that runs for us:
 
 | Channel | Cadence | Notes |
@@ -114,6 +124,9 @@ One "ad of the day" note coordinates everything: every venue promotes the same o
 | Free classified boards | Post, one at a time | No account/password/payment; verify public URL; drop after two failed checks |
 
 Your table will differ. Having one — researched first, updated after every reaction — is the entire point.
+
+| <img src="assets/sprites/jesse-alert.png" width="110" alt="Jesse alert"> | **Jesse:** "This list is short because each item on it cost somebody an account — read it before your first run." |
+|---|---|
 
 ## 🚫 The never-dos
 
@@ -156,6 +169,10 @@ Before any run gets called done:
 - [ ] Tomorrow's rotation is set (next offer type, next eligible venues) so the next run starts from state, not improvisation.
 
 ## 🏆 Honest results
+
+
+| <img src="assets/sprites/jesse-happy.png" width="110" alt="Jesse happy"> | **Jesse:** "Here's where it lands: channels still yours, posting daily, while you do literally anything else." |
+|---|---|
 
 Campaigns run this way have posted daily since late November 2026 across a Facebook Page, Facebook groups, Bluesky, Threads, Instagram, and free classified boards. The one ban in the setup's history came first — a new Pinterest account suspended the day it bulk-posted product pins — and it's the reason this guide exists. Since the rules-first approach was adopted: no bans, no strikes, no accounts lost.
 

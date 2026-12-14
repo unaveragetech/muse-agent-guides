@@ -4,6 +4,9 @@ Most solvers give you an answer. Ours gives you an answer *and the shortest veri
 
 That's the engine. Dijkstra over a proof graph, a neural router whispering which rules to try, rule evolution breeding new shortcuts, and classical substitutions turned into exact-root express lanes. It runs live in a dashboard Space where you can type your own equation and watch it solve with exact rational arithmetic — no floating-point hand-waving, no "trust me" decimals.
 
+| <img src="assets/sprites/jesse-waving.png" width="110" alt="Jesse waving"> | **Jesse:** "Hey, I'm Jesse — this engine doesn't just answer, it proves, and I'll show you the receipts." |
+|---|---|
+
 > [!TIP]
 > **Straight talk before the sales pitch:** this is a research build, verified on fixtures — not a product, and not new mathematics. The substitutions it exploits are classical. What's new is the packaging: an engine that hunts for the *shortest verified* path, certifies every step, and publishes its failures next to its wins. If you want a solver that never shows its work, there are a hundred. This one shows everything.
 
@@ -28,8 +31,14 @@ Version 1 searched in batches — throw a width of candidates at the problem, ex
 | Total attempts | 56 | **37** |
 | Factorable cases | slower | **wins** |
 | Region cases | **wins** | loses |
+![Benchmark attempts: v1 batch search 56 vs v2 proof-graph Dijkstra 37](assets/charts/math-attempts.png)
+
+*Same 10/10 certified, a third fewer attempts — and the region-case loss stays printed.*
 
 Read that table the honest way: v2 certifies everything v1 did in a third fewer attempts, and it still loses on region cases. We publish both halves because a benchmark that only shows wins is an ad, not a measurement. The shortest-path framing is a genuine improvement on the cases where structure exists to exploit — and where it doesn't, the engine says so in the numbers instead of hiding behind a cherry-picked fixture set.
+
+| <img src="assets/sprites/jesse-thinking.png" width="110" alt="Jesse thinking"> | **Jesse:** "The router guesses, the verifier decides — keep that order and the engine stays honest." |
+|---|---|
 
 ## 🧭 A neural router that advises — and gets overruled
 
@@ -65,6 +74,10 @@ Some polynomials are compositions — a polynomial of a polynomial. Recognize th
 
 Palindromic quartics — coefficients that read the same forwards and backwards — hide a reciprocal substitution that halves the problem. On irreducible palindromic quartics, the engine now lands **exact solutions in 4 verified steps, versus 15 attempts that produced intervals only** before the rule existed. A sweep of **57 palindromic quartics** showed the same pattern holding across the family.
 
+![Palindromic quartics: 15 attempts intervals-only vs 4 verified steps exact](assets/charts/math-steps.png)
+
+*Exact solutions in 4 verified steps, where 15 attempts used to buy intervals only.*
+
 > [!WARNING]
 > **Degree-6 palindromic cases are unproven** and labelled unproven in the engine. The pattern looks like it should extend; "looks like" is not a proof, so it doesn't get claimed. When it's verified, it'll say verified. Until then, the label stays.
 
@@ -83,6 +96,9 @@ All of this runs in a live Space dashboard, because a proof engine you can't wat
 - **Benchmark panel** — v1 vs v2, attempts and outcomes, region-case losses included.
 
 The dashboard is the argument. Anyone can describe a shortest-path proof engine; watching the frontier collapse onto a 4-step exact solution for a quartic that used to take 15 attempts of intervals makes the case in seconds.
+
+| <img src="assets/sprites/jesse-pointing.png" width="110" alt="Jesse pointing"> | **Jesse:** "Want one for your domain? Here are the five moves." |
+|---|---|
 
 ## 🚀 Build your own in five moves
 
@@ -106,6 +122,9 @@ Then do the part most people skip: publish the failures next to the wins. The 0-
 - [ ] Custom inputs solve with exact arithmetic, not floating-point approximations
 
 ## 📈 The honest scoreboard
+
+| <img src="assets/sprites/jesse-happy.png" width="110" alt="Jesse happy"> | **Jesse:** "Wins, losses, and the unproven bits — all on the scoreboard, none of it hidden." |
+|---|---|
 
 What exists: a working research engine that certifies 10/10 benchmark fixtures in 37 attempts against batch search's 56, finds exact roots in 3–4 steps via composition where intervals were the old ceiling, cracks palindromic quartics in 4 steps instead of 15, and does all of it in a live dashboard you can poke with your own equations.
 

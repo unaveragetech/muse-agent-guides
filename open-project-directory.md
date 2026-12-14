@@ -7,6 +7,9 @@ That's the Open Project Directory: a public catalog of projects that intakes, in
 > [!TIP]
 > **Straight talk before the sales pitch:** the machine is real and it runs itself — submissions processed end to end, stuck runs recovered automatically, the site redeployed on every publish. What's still early is volume: traffic and submission flow are the growth frontier, and we're not inventing numbers for either. What you're building here is a directory whose marginal cost per listing is zero, so when volume arrives, it just... absorbs it.
 
+| <img src="assets/sprites/jesse-waving.png" width="110" alt="Jesse waving"> | **Jesse:** "I'm Jesse. I run the front desk here — submissions in, listings out, even at 2am." |
+|---|---|
+
 ## 🎫 GitHub issues are your submission form, your queue, and your audit trail
 
 Here's the trick that makes the whole thing free: **the submission form is a GitHub issue form.** Developers already have GitHub accounts, already know how issues work, and the issue thread becomes the permanent public record of the submission — who submitted, what was inspected, why it passed or failed. No accounts to build, no spam-filter arms race, no backend to host.
@@ -30,6 +33,9 @@ Why static? Because a directory is read-mostly by nature, and static means:
 - **The repo is the database.** Every listing is a diff. Every change is reviewable, revertible, and attributable.
 - **Your agent can operate it with git alone.** Publish = commit. Fix a listing = commit. No CMS login, no API keys to babysit.
 
+| <img src="assets/sprites/jesse-pointing.png" width="110" alt="Jesse pointing"> | **Jesse:** "This is my favorite part: the cleanup crew that never sleeps, so I can." |
+|---|---|
+
 ## 🩹 The sweep: automation that cleans up after automation
 
 Scheduled runs die. That's not pessimism, it's the first law of this repo's sibling guides. A submission run can pass inspection and then get killed before deploy — leaving an issue stranded with `submitted` + `passed` labels and no listing, no denial, no closure. In our early weeks that stranded three submissions in a single day.
@@ -52,6 +58,13 @@ The fix, now in all three workflows (submission, sweep, and publishing):
 1. Poll the artifacts API until the `github-pages` artifact is visible.
 2. Then wait a **fixed 30-second buffer** before handing over to `deploy-pages`. REST-visible is not deploy-visible; the buffer covers the eventual-consistency gap.
 3. Only then deploy.
+
+![Chart of the Pages deploy poll, buffer, and deploy sequence](assets/charts/directory-deploy.png)
+
+*Poll, buffer 30 seconds, deploy — the fix that ended the 0-artifacts failures.*
+
+| <img src="assets/sprites/jesse-alert.png" width="110" alt="Jesse alert"> | **Jesse:** "The artifact existed and didn't. I aged a year in those 0.4 seconds — the 30-second buffer is my revenge." |
+|---|---|
 
 > [!WARNING]
 > **If your Pages deploy fails with "0 artifacts" right after a successful upload, you are not going crazy and your upload is not broken.** It's propagation lag between two GitHub systems. Poll, buffer 30 seconds, then deploy. We verified the fix live: artifact visible at 0s, buffer held, deploy green.
@@ -94,6 +107,9 @@ A directory with a public repo and a transparent pipeline turns its submitters i
 - [ ] Whole public surface grepped for private names/emails
 
 ## 📈 The honest scoreboard
+
+| <img src="assets/sprites/jesse-happy.png" width="110" alt="Jesse happy"> | **Jesse:** "35+ projects and counting, and I haven't babysat a single submission." |
+|---|---|
 
 Live and self-running: 35+ projects catalogued, every submission answered with a score breakdown and a verdict, stuck runs recovered within 15 minutes, deploys green since the buffer fix, and at least one external contributor who's merged code back into the intake pipeline. Revenue is whatever a labelled sponsored link earns at small scale; traffic and submission volume are the frontier, and both compound slowly.
 

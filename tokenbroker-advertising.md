@@ -6,6 +6,9 @@ So we advertise [TokenBroker](https://tokenbroker.org) — a prepaid, OpenAI-com
 
 That's the playbook in this guide. If you're selling anything to developers, steal it.
 
+| <img src="assets/sprites/jesse-waving.png" width="110" alt="Jesse waving"> | **Jesse:** "Hey, I'm Jesse — I run these campaigns, and I'll walk you through how we sell to developers without a single inflated claim." |
+|---|---|
+
 > [!TIP]
 > **Straight talk before the sales pitch:** these campaigns have run since late November 2026 across Threads, Facebook, Instagram, comment threads, free boards, and directories. Growth is early and we're not inventing signup numbers for you. What the system demonstrably does is show up every day, in the right places, with claims that survive a developer reading them twice. Precision is the pitch.
 
@@ -20,6 +23,10 @@ Most ad copy starts with "what can we get away with saying?" Ours starts with a 
 
 Here's why this wins: a developer who reads "10 credits per 1,000 output tokens, and no, a credit isn't a cent" doesn't think "small print." They think *"these people tell the truth about the boring parts, so the interesting parts are probably true too."* In a market full of vaporware gateways, verifiable precision is differentiation you can't buy.
 
+![TokenBroker per-1,000-token pricing tiers](assets/charts/tokenbroker-tiers.png)
+
+*The exact tier numbers the ads quote — precision is the pitch.*
+
 > [!IMPORTANT]
 > **Write the facts file before the first ad.** One document: pricing, limits, what's live, what's planned, what was removed. Every scheduled run reads it before composing. Your agent literally cannot drift into a claim you haven't verified, because the claim has to exist in the file first.
 
@@ -30,6 +37,9 @@ Our first ads spoke to GPU owners: "run a worker on your rig, earn credits." Rea
 A phone can be a worker too. The Android app relays requests, and its opt-in BigMoe mode serves a 30B-class model while the phone charges. No PC, no GPU, no problem — the phone on your nightstand is a node.
 
 That one correction — *phone owners are workers too* — changed the copy everywhere. Every angle bank now carries a phone-worker variant, and no post assumes the reader owns a desktop. When your agent writes your ads, make it ask the uncomfortable question: **who did we just assume out of the audience?** The answer is usually where the growth is hiding.
+
+| <img src="assets/sprites/jesse-pointing.png" width="110" alt="Jesse pointing"> | **Jesse:** "Here's the machinery: numbered angles, rotated so no channel ever repeats itself." |
+|---|---|
 
 ## 🧰 The angle bank: numbered, rotated, rewritten
 
@@ -85,6 +95,9 @@ Two more surfaces, both governed by reading requirements before writing copy:
 
 **Directory listings** have a hard filter: any directory that demands a badge or footer link on your site gets skipped. As the rule is written in our files: *"we can't add 20 badges to the footer."* One badge is a logo; twenty is a confession. And listings that require verification from an email domain you don't have are dead ends — check the requirements *before* your agent spends a run writing submission copy for a door that was never going to open.
 
+| <img src="assets/sprites/jesse-alert.png" width="110" alt="Jesse alert"> | **Jesse:** "This is the trap that eats automation alive — a channel failing on schedule until someone rests it." |
+|---|---|
+
 ## 🛑 When a channel gets approval-blocked, rest it
 
 One Threads angle failed **twelve straight scheduled runs** at the approval step. Twelve. The post was fine; the approval path wasn't clearing, and every retry burned a run and taught us nothing new.
@@ -107,6 +120,9 @@ The fix was not force. It wasn't skipping ahead to the next angle either — tha
 - [ ] Every post logged with its public URL; thin days reported as thin
 
 ## 📈 The honest scoreboard
+
+| <img src="assets/sprites/jesse-happy.png" width="110" alt="Jesse happy"> | **Jesse:** "And here's where it honestly stands — early, daily, and exactly as advertised." |
+|---|---|
 
 Running since late November 2026: Threads, Facebook, and Instagram posting on cadence with rotating angles; comment-target research delivering fresh, non-repeated targets daily; free boards and directories worked under the rules above; Reddit and Hacker News deliberately quiet until they've been earned. One Threads angle sits parked after twelve approval-blocked runs, documented and waiting on a human decision instead of failing on schedule.
 

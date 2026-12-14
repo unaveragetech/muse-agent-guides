@@ -14,6 +14,9 @@ Muse has its own cloud browser, and that browser can't see your conversation or 
 > [!TIP]
 > This isn't a theory. This exact setup has run the SR-BWCA research loop in production since 2026-11-27 — real scripts, real rewrites, real GPU runs. Everything marked **verified** below actually happened. Anything marked **same pattern, not yet done** follows the same proven steps but hasn't been run in this setup yet. That labelling is deliberate: you always know exactly how solid the ground is.
 
+| <img src="assets/sprites/jesse-waving.png" width="110" alt="Jesse waving"> | **Jesse:** "Hey, I'm Jesse — I'll walk you through this one. First move: meet the team your agent is about to start directing." |
+|---|---|
+
 ---
 
 ## 🎭 Meet the team
@@ -27,6 +30,10 @@ Muse has its own cloud browser, and that browser can't see your conversation or 
 | ChatGPT | `chatgpt.com` | General compute / second opinion | **Same pattern, not yet done** — no ChatGPT sign-in exists in this setup yet |
 
 And your agent's role? **Researcher in charge and quality gate.** The third-party AI is compute only — it validates, rewrites, and researches. Your agent checks the output against the actual files, decides what's real, and reports the score straight, wins and losses alike. That's the difference between a relay and a research lead.
+
+![Verified status of each third-party AI app in this setup](assets/charts/third-party-verified.png)
+
+*Four of the five are verified in production; ChatGPT follows the same pattern, not yet run.*
 
 ---
 
@@ -61,6 +68,9 @@ One browser task per app, one time. The browser's login agent handles sign-in: s
 - **Kaggle** — sign in the same way. It's your fallback compute when Colab can't run.
 
 ---
+
+| <img src="assets/sprites/jesse-pointing.png" width="110" alt="Jesse pointing"> | **Jesse:** "This loop is the whole system — five steps, every round, no shortcuts. Step 5 is where I earn my keep." |
+|---|---|
 
 ## 🔁 The loop that runs the whole show
 
@@ -138,6 +148,9 @@ DeepSeek's long replies stop partway and show a **Continue** button. The real v3
 ## 🛡️ Rules that prevent the known failures
 
 Every one of these was bought with a real failure in this setup. Follow them and you skip the tuition.
+
+| <img src="assets/sprites/jesse-alert.png" width="110" alt="Jesse alert"> | **Jesse:** "Every rule below cost us a real failure first — read this section before your first round, not after." |
+|---|---|
 
 ### One Colab tab, ever
 - **Only ONE Colab tab at a time, total.** Close a Colab window when its work is done before opening another.
@@ -220,6 +233,9 @@ Hard rules:
 ## 🧾 The receipts
 
 This guide is distilled from a setup that's been running for real:
+
+| <img src="assets/sprites/jesse-happy.png" width="110" alt="Jesse happy"> | **Jesse:** "The receipts, wins and losses both — this is what 'verified' actually looks like." |
+|---|---|
 
 - DeepSeek research loop authorized 2026-11-27; first test passed the 2,086-line v3 script to DeepSeek, Continue pressed 3×, optimized variant (2,061 lines) downloaded and verified locally with `py_compile`.
 - Qwen validation round for v5 (existing chat); upload failed on a stale reference, task aborted, no verdict — recorded as a failure, not a result. The record stays honest, which is exactly why the wins mean something.

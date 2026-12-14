@@ -7,6 +7,9 @@ The secret is almost insultingly simple: **don't get around Facebook's automatio
 > [!TIP]
 > **Straight talk before the sales pitch:** this exact method has run daily posting since late October 2026 across a Page, Facebook groups, and a store Page — zero restrictions. The one suspension in our history was on Pinterest, from bulk product pins on a brand-new account. Different platform, different mistake, and the lesson is baked into everything below.
 
+| <img src="assets/sprites/jesse-waving.png" width="110" alt="Jesse waving"> | **Jesse:** "Hey, I'm Jesse — I'll walk you through this one. The whole trick is that there is no trick." |
+|---|---|
+
 ## 🖐️ The one principle: be the owner's hands
 
 Everything your agent does on Facebook must be something you could do yourself, by hand, in the same amount of time, from the same account. The moment it does something no human would do — or does it at a speed no human could — it becomes the thing Facebook's detection is hunting.
@@ -37,6 +40,9 @@ The one exception is a pre-authorized deal rotation, where you've explicitly lif
 
 This isn't bureaucracy. It's the difference between an agent that *represents* you and one that *improvises* as you. Only one of those keeps your trust past week two.
 
+| <img src="assets/sprites/jesse-pointing.png" width="110" alt="Jesse pointing"> | **Jesse:** "This next section is the one that actually keeps your account alive — pacing beats cleverness, every time." |
+|---|---|
+
 ## 🐌 Human pacing is the whole game
 
 Facebook doesn't ban accounts for posting. It bans accounts for posting like machines. So your agent posts like a person with a life:
@@ -47,8 +53,14 @@ Facebook doesn't ban accounts for posting. It bans accounts for posting like mac
 - **Varied copy, every time.** Never the same text twice in a row, never identical copy blasted across groups. Rewrite the hook for each destination. Same product, fresh words.
 - **Never the same product twice in a row** in a rotation. Alternate products and post types.
 
+![Chart of human pacing limits: one post per group per day, 30-60 minutes between posts](assets/charts/facebook-pacing.png)
+*The pacing limits that keep posting human: one post per group a day, 30–60 minutes between posts.*
+
 > [!WARNING]
 > **War story: the scheduling flag that didn't hold.** We once trusted a scheduled-publish-time option to space posts out for us. It didn't. Four posts went live inside two minutes — exactly the machine pattern this whole guide exists to avoid. Lesson learned cheap, and now it's a rule: **pacing is done by the schedule and the agent, never delegated to a platform flag you haven't verified holds.** If you can't watch it space the posts, assume it won't.
+
+| <img src="assets/sprites/jesse-alert.png" width="110" alt="Jesse alert"> | **Jesse:** "If Facebook ever asks for proof, this is the page to re-read before touching anything." |
+|---|---|
 
 ## 🛑 When Facebook pushes back, stop
 
@@ -91,6 +103,9 @@ Before any post is reported live:
 - [ ] The next post in the rotation is a different product with fresh copy
 
 ## 📈 The honest scoreboard
+
+| <img src="assets/sprites/jesse-happy.png" width="110" alt="Jesse happy"> | **Jesse:** "Zero restrictions, daily posting, and I get to do the typing — that's the scoreboard I like." |
+|---|---|
 
 Daily posting since late October 2026 — a Page, groups, and a store Page — with **zero restrictions** under this method. Not zero failures: runs die, approvals time out, posts occasionally need a second attempt the next day. But the account has never been warned, restricted, or checkpointed into trouble, because there's never been anything to catch. The single suspension in our history came from bulk pins on a brand-new Pinterest account — the exact pattern this guide forbids.
 

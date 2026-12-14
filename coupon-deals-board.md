@@ -15,6 +15,9 @@ That's the Coupon Deals Board: an internal Muse Space that treats a coupon feed 
 
 Got them? Let's build the board.
 
+| <img src="assets/sprites/jesse-waving.png" width="110" alt="Jesse waving"> | **Jesse:** "Hey, I'm Jesse — let's turn a pile of weekly ads into a board full of ready-made posts." |
+|---|---|
+
 ## 📡 Tap the same feed the coupon apps use
 
 Here's the move most people miss: you don't scrape weekly ads yourself. A family coupon app already consumes a live deal feed — Flipp's weekly-ad data — and your board can pull that same feed directly. No HTML scraping, no PDF circulars, no manual deal-hunting at 6am.
@@ -52,6 +55,12 @@ Now the war story, because this is where the guide pays for itself.
 
 Our first pull: 120 deals. Of those, **101 mentioned milk.** Nineteen were already expired. The feed was dominated by a handful of stores running near-identical dairy promotions, with duplicates stacked on duplicates. A board that posts raw feed output would have spent its first month as a milk advertisement with occasional interruptions.
 
+![Chart of the first feed pull: 101 of 120 deals mentioned milk, 19 already expired](assets/charts/coupon-feed.png)
+*Our first pull in one picture: 101 of 120 deals mentioned milk, and 19 were already expired.*
+
+| <img src="assets/sprites/jesse-shrug.png" width="110" alt="Jesse shrugging"> | **Jesse:** "101 milk deals. I don't make the feed, I just curate it." |
+|---|---|
+
 So the board's real job is filtration, and the rules are unglamorous:
 
 1. **Filter by date first.** Anything expired or expiring before it can realistically post is dead on arrival. Nineteen of our first 120 never made it past this gate.
@@ -61,6 +70,9 @@ So the board's real job is filtration, and the rules are unglamorous:
 
 > [!WARNING]
 > **The near-match trap.** Those two featured sleepers had no exact Amazon ASIN — close matches existed, exact ones didn't. The temptation is to attach the near-match and collect the commission anyway. Don't. **A near-match ASIN is not worth attaching:** the click lands on the wrong product, the buyer feels baited, and your disclosure line becomes a lie by implication. The rule on our board: exact ASIN, labelled sponsored link, or no money link at all. A deal with no money link still builds presence; a deal with the wrong link burns trust you can't re-earn.
+
+| <img src="assets/sprites/jesse-pointing.png" width="110" alt="Jesse pointing"> | **Jesse:** "Ready to build yours? These five moves are the whole recipe." |
+|---|---|
 
 ## 🚀 Build it in five moves
 
@@ -96,6 +108,9 @@ User-submitted deals and one-off finds enter through manual add, into Draft, thr
 - [ ] Manual add routes through Draft like everything else
 
 ## 📈 The honest scoreboard
+
+| <img src="assets/sprites/jesse-happy.png" width="110" alt="Jesse happy"> | **Jesse:** "The board feeds the rotation every day — now it just needs better raw material than milk." |
+|---|---|
 
 The board is live, pulling real deals daily, and feeding the rotation — copy-ready units, status pipeline, placement log, all of it. What it has not done is manufacture demand out of a dairy-heavy feed, and we're not going to invent click or sales numbers to pretend otherwise.
 

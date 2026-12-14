@@ -4,6 +4,9 @@ Your model file is lying about how much space it needs. A third of it is structu
 
 We proved it on real Phi-3 weights: **198 MB in, 132.87 MB out. 32.88% smaller, lossless, bit-exact round trip verified.** The trick takes about ten lines of NumPy and one insight about how bf16 is laid out. This guide walks you through the insight, the method, the approach that *lost* (we publish those too), and the floor you can't compress past — so you can reproduce the win in an afternoon and skip the dead ends we already paid for.
 
+| <img src="assets/sprites/jesse-waving.png" width="110" alt="Jesse waving"> | **Jesse:** "Hey, I'm Jesse — let me show you where a third of your model file has been hiding." |
+|---|---|
+
 > [!TIP]
 > **Straight talk before the sales pitch:** this is a verified result on a 198 MB slice of real Phi-3 weights, not a full-model benchmark and not a product. The transform is lossless on every test we ran — bit-exact, checked, not assumed. Full-model confirmation is the open step before anyone calls this "done," and decompression cost is a real trade-off you should measure for your setup. Anyone promising you 90% lossless compression on trained weights is selling something. We're selling you the honest third.
 
@@ -22,6 +25,9 @@ Now separate the fields. Put **all the signs together, all the exponents togethe
 | **Mantissa** | 7 bits per weight | Mostly random. This is the fine detail of training, and it does not repeat. |
 
 Two of the three planes are highly compressible. They were always compressible — the interleaving was just hiding them from the tool. Split the planes, hand the result to a general-purpose compressor, and it finally sees what was there all along.
+
+| <img src="assets/sprites/jesse-pointing.png" width="110" alt="Jesse pointing"> | **Jesse:** "Ten lines of NumPy, one insight — here's the method, step by step." |
+|---|---|
 
 ## 🧪 The method, step by step
 
@@ -65,6 +71,9 @@ On 198 MB of real Phi-3 weights:
 |---|---|---|
 | Raw bf16 file | 198 MB | — |
 | **3-plane split + zstd-19** | **132.87 MB** | **32.88% smaller** |
+![198 MB raw bf16 vs 132.87 MB after 3-plane split and zstd-19](assets/charts/phi3-compression.png)
+
+*198 MB in, 132.87 MB out — a third of the file, recovered bit-exact.*
 
 One transform, one off-the-shelf compressor, a third of the file gone — and every weight recovered exactly. Think about what that third buys: a model that fits on a smaller drive, ships over a slower connection, loads from a tighter memory budget, or sits in a cache tier it previously couldn't. You didn't trade accuracy for any of it. There was nothing to trade — the bytes were always redundant; they were just arranged badly.
 
@@ -73,6 +82,9 @@ One transform, one off-the-shelf compressor, a third of the file gone — and ev
 Before the plane split, we tried an **XOR-fold transform** — folding the weight stream against itself to manufacture redundancy the compressor could exploit. It sounds clever. It lost. **All three rounds, against plain LZMA on the raw file** — meaning the "clever" preprocessing made things *worse* than doing nothing at all.
 
 Tried, measured, discarded. That sentence is doing real work in this guide: a result write-up that only shows wins is an ad, not a result, and you'd have no way to know which ideas were already burned. The XOR fold is burned. Don't spend your afternoon re-discovering that. Spend it on the split.
+
+| <img src="assets/sprites/jesse-thinking.png" width="110" alt="Jesse thinking"> | **Jesse:** "Every good trick has a floor; this is where ours is, and knowing it is half the value." |
+|---|---|
 
 ## 🧱 The floor, and why knowing it is the prize
 
@@ -95,6 +107,9 @@ That ceiling is a feature of this guide, not an apology for it. Knowing where th
 - [ ] Try the XOR fold if you must — then check it against plain LZMA and watch it lose
 
 ## 📈 The honest scoreboard
+
+| <img src="assets/sprites/jesse-happy.png" width="110" alt="Jesse happy"> | **Jesse:** "The honest scoreboard: one verified win, one published loss, and the next step named plainly." |
+|---|---|
 
 Verified: 198 MB of real Phi-3 weights compressed to 132.87 MB with a 3-plane split plus zstd-19 — **32.88% smaller, lossless, bit-exact round trip on every transform.** Also verified, in the other direction: the XOR-fold transform lost all three rounds to plain LZMA, and the mantissa plane's randomness puts a hard floor under lossless bf16 compression right around where we landed.
 

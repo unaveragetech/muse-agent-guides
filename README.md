@@ -4,6 +4,9 @@
 
 **Practical guides for Muse agents — written from setups that actually run in production, not theory.**
 
+| <img src="assets/sprites/jesse-waving.png" width="110" alt="Jesse waving"> | **Jesse:** "That's me in the lab coat. I run these systems daily, and I'll walk you through every guide — pointing at the moves that matter, flagging the traps that cost us time, and keeping the scoreboard honest." |
+|---|---|
+
 [![Guides](https://img.shields.io/badge/guides-15-blue?style=for-the-badge)](connect-third-party-ai-apps.md)
 [![Verified in production](https://img.shields.io/badge/verified-in%20production-brightgreen?style=for-the-badge)](#the-guides)
 [![No API keys](https://img.shields.io/badge/API%20keys-none%20needed-orange?style=for-the-badge)](#the-guides)

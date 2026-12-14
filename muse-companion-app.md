@@ -7,6 +7,9 @@ That's the Companion app. A rich, personalized Android front-end for your Muse a
 > [!TIP]
 > **Straight talk before the sales pitch:** there is no private Muse Android API. Nobody gets one, including us. So this app doesn't pretend otherwise — it controls your agent by staging messages through Android's share target into the Muse app, then capturing the reply. The handoff stages the message in Muse rather than sending invisibly, and the app says so on the button. Everything else — the routing brain, the tools, the character — is real, running on the device, verified build by build. The current version is v2.5.0.
 
+| <img src="assets/sprites/jesse-waving.png" width="110" alt="Jesse waving"> | **Jesse:** "Hi, I'm Jesse — I live in this app now. Let me show you around my house." |
+|---|---|
+
 ## 🚪 No API? Use the front door Android already built
 
 Here's the trick the whole app stands on: **Android's share target is a public, supported way to hand text to another app.** The Companion stages your message into Muse through the share sheet, drives the composer via accessibility, and captures the reply when it lands. No private API, no scraping, no fragile hacks — the front door, used politely.
@@ -20,12 +23,19 @@ Making that reliable took real engineering, because V1 hung. Silently. For thirt
 - **Reply capture that doesn't guess by position.** An early version filtered reply text to below the composer and missed everything. Capture now reads the conversation, not the coordinates.
 - **Notification backup.** If Android blocks the return trip to the Companion, the reply arrives as a notification instead of vanishing.
 
+| <img src="assets/sprites/jesse-alert.png" width="110" alt="Jesse alert"> | **Jesse:** "V1 hung in silence and told nobody. Every failure since has had to introduce itself out loud." |
+|---|---|
+
 > [!WARNING]
 > **The silent-failure rule:** if your app can hang without telling the user why, it will — usually on their phone, usually at the worst moment. Every wait in the Companion has a budget, every failure has a message, and diagnostics are one tap from copyable. Build that in from V1 and skip our tuition.
 
 ## 🧠 A brain in your pocket that knows its limits
 
 The Companion bundles **llama.cpp** natively in the APK and downloads **SmolLM2-360M** at runtime — about 258 MB, resumable over HTTP Range if the connection drops, with a progress bar, percentage, ongoing notification, retry with backoff, and a persisted error with a Retry button if it truly fails. Setup cannot fail silently. That sentence is load-bearing, because of this story:
+
+![Chart comparing Companion app and on-device model sizes](assets/charts/companion-sizes.png)
+
+*The app stays light; the roughly 258 MB brain downloads at runtime and resumes if interrupted.*
 
 For two versions, the model download URL pointed at a file that **never existed**. Every download 404'd. Nobody noticed, because the download had never once been run end to end — it was written, reviewed, shipped, and broken the whole time. The fix took minutes. The lesson is permanent:
 
@@ -69,6 +79,9 @@ A front-end earns its home-screen spot by being delightful daily, not just cleve
 
 Settings are grouped into section cards with jump chips, because a companion you can't customize is just another app. Assistant name, character style and size, voice, connection — yours to tune, applied instantly, previewed live.
 
+| <img src="assets/sprites/jesse-pointing.png" width="110" alt="Jesse pointing"> | **Jesse:** "Building your own? This is the order that keeps you out of trouble." |
+|---|---|
+
 ## 🚀 Build it in this order
 
 1. **Handoff first.** Share-intent staging, scored composer detection, time budgets, reply capture, notification backup. If the round trip isn't bulletproof, nothing else matters.
@@ -90,6 +103,9 @@ Settings are grouped into section cards with jump chips, because a companion you
 - [ ] Diagnostics copyable in one tap, so a bug report carries evidence
 
 ## 📈 The honest scoreboard
+
+| <img src="assets/sprites/jesse-happy.png" width="110" alt="Jesse happy"> | **Jesse:** "v2.5.0 and counting — every version, I get a little more at home on your phone." |
+|---|---|
 
 v2.5.0 today: handoff round trip confirmed on a real phone, character system shipped, router and tool harness built and build-verified every version. Phone testing remains the ongoing gate — each build is verified on the build side first, and the newest features earn their "works" label on-device, one version at a time. The handoff stages your message in Muse where you can see it, rather than sending invisibly — that's the honest shape of "no private API," and the app never pretends otherwise.
 

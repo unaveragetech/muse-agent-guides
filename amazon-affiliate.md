@@ -11,12 +11,18 @@ The catch has always been the legwork: researching venues, writing posts, buildi
 > [!IMPORTANT]
 > **You sign up, your agent does everything else.** Amazon's sign-in page refuses AI agents — verified, the agent couldn't sign in to Associates Central at all. Account creation, tax and payment info, and adding properties are yours. The property list, link building, post writing, venue research, and rule-keeping? All agent.
 
+| <img src="assets/sprites/jesse-waving.png" width="110" alt="Jesse waving"> | **Jesse:** "Hey, I'm Jesse — you do the 15-minute signup, I run the posting machine. Here's how we split it." |
+|---|---|
+
 ## 🎒 What you need before you start
 
 - **15 minutes to do the signup yourself** — and the willingness to pop into Associates Central whenever a new property needs adding. There's no workaround for Amazon's agent block, and you don't need one.
 - **At least one property to list** — a website, storefront page, blog, or social profile where your links will live. More is better. List everything you might plausibly post on.
 - **One posting surface you own** — your Page, your profile, your site. Groups are reach you rent; your own surface is the base that never evicts you.
 - **A log file** — date, product, channel, link. Future-you will want it the first time a group removes a post or Amazon asks where a link appeared. Your agent keeps it; you just need it to exist.
+
+| <img src="assets/sprites/jesse-pointing.png" width="110" alt="Jesse pointing"> | **Jesse:** "Nine steps, in order — step 6 is the one that quietly saves accounts, so don't skip ahead." |
+|---|---|
 
 ## 🚀 The playbook
 
@@ -61,6 +67,9 @@ This is the binding rule that keeps the whole operation clean: **every new socia
 
 Since only you can add properties, new channels launch in two beats: your agent posts non-Amazon content there first (in our setup, our own store products carry the channel), and the Amazon links start the moment you confirm the property is added. Plan launches around that rhythm and it never slows you down.
 
+| <img src="assets/sprites/jesse-alert.png" width="110" alt="Jesse alert"> | **Jesse:** "This is where accounts die — the venue map below is drawn from bans we watched happen." |
+|---|---|
+
 ### 7. Pick venues like an insider, not a tourist
 
 Affiliate links are welcome in far fewer places than you'd expect — and the places that ban them ban *hard*. Your agent reads every venue's rules before the first post. Here's the map we drew:
@@ -69,6 +78,10 @@ Affiliate links are welcome in far fewer places than you'd expect — and the pl
 - **Slickdeals: closed.** Staff-curated, not a surface for you.
 - **Facebook deal groups: it depends, and that's the opportunity.** Many ban member affiliate links; some allow them with admin approval and an "(ad)" marker; some welcome them with disclosure. The groups that welcome them are gold — your agent checks each group's rules, messages admins where approval is required, and waits for the yes.
 - **Pinterest: a trap for new accounts.** We watched a brand-new account get suspended the same day it was created for posting multiple product pins with links at once. We dropped Pinterest entirely rather than appeal. If you use it, warm the account up slowly with non-promotional content first — and add it as a property before any link appears.
+
+![Affiliate-link rules by venue: welcome, approval needed, or banned](assets/charts/amazon-venues.png)
+
+*Where affiliate links can and can't go — researched venue by venue before the first post.*
 
 Your own Page, profile, and website are the safe base. Groups are rented reach. Run both, in that order of trust.
 
@@ -113,6 +126,9 @@ Before the first post goes live:
 - [ ] Calendar note set for the 180-day qualifying-sales deadline
 
 ## 📈 Honest results, real position
+
+| <img src="assets/sprites/jesse-happy.png" width="110" alt="Jesse happy"> | **Jesse:** "Real position, no screenshots — clicks phase, account alive, gate in sight." |
+|---|---|
 
 The account behind this guide went live in late November 2026 and is in the clicks phase: links built right, disclosure on every post, venues researched before posting, one channel (Bluesky) deliberately kept Amazon-free until it's added as a property, and Pinterest abandoned after a same-day suspension rather than appealed. Everything is aimed at the 3-qualifying-sales-in-180-days gate.
 

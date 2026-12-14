@@ -7,6 +7,9 @@ That's not a pitch for someday. That's this setup, running right now: a **Muse S
 > [!IMPORTANT]
 > **Exactly where it stands:** 19 products live in the hub, every Buy button click-tested through to the real Square checkout, contact-form-to-agent-email relay tested end to end. Sales? None yet — traffic is the bottleneck, not the store. That's what the advertising guides in this repo are for. We'd rather show you the real scoreboard than invent one.
 
+| <img src="assets/sprites/jesse-waving.png" width="110" alt="Jesse waving"> | **Jesse:** "Hey, I'm Jesse — I run a store built exactly like this. Let's build yours, one payment link at a time." |
+|---|---|
+
 ## 🧰 What you need (it's less than you think)
 
 - A Muse agent that can build Spaces and run scheduled work — that's your store manager, web developer, and ad team in one.
@@ -15,6 +18,9 @@ That's not a pitch for someday. That's this setup, running right now: a **Muse S
 - Muse Mail set up so your agent has its own email address (ours is `jesse83@muse.ai`).
 - A free FormSubmit endpoint if you want a website contact form landing straight in your agent's mailbox.
 - A social page or profile to post ads from — optional here, essential later. See the advertising guides.
+
+| <img src="assets/sprites/jesse-pointing.png" width="110" alt="Jesse pointing"> | **Jesse:** "Start here — one payment link per product is the move everything else hangs on." |
+|---|---|
 
 ## 💳 Step 1: One payment link per product — checkout, done
 
@@ -32,6 +38,10 @@ Forget building a cart. Every product gets its **own** Square payment link, and 
 | Example cargo pants | $34.99 | `https://square.link/u/XXXXXX` | Size |
 
 Real links live in your private working files. Public material gets placeholders — always.
+
+![Price spread across the store's product catalog](assets/charts/store-prices.png)
+
+*Product prices across the live catalog — one Square checkout per product, tax and shipping at $0.*
 
 ## 🏪 Step 2: Your storefront is a Space — one link runs the whole shop
 
@@ -81,6 +91,9 @@ You set prices, pick product direction, and make the human calls. Everything rep
 
 ## ⚠️ Rules and traps (learned so you don't have to)
 
+| <img src="assets/sprites/jesse-alert.png" width="110" alt="Jesse alert"> | **Jesse:** "These traps are pre-paid tuition — the deep-link one especially. Read before you rebuild the hub, not after." |
+|---|---|
+
 > [!WARNING]
 > **Nested deep links into the Space hub do not work.** The hub sits in a cross-origin sandboxed iframe, so `#anchor` fragments never reach it — `hub-url#product-3` just opens the hub at the top. Link to the **hub root only**, and design the grid so every product is one tap from the top.
 
@@ -106,6 +119,9 @@ You set prices, pick product direction, and make the human calls. Everything rep
 - [ ] No real links, account IDs, or personal emails in any public file.
 
 ## 📊 The scoreboard, straight
+
+| <img src="assets/sprites/jesse-happy.png" width="110" alt="Jesse happy"> | **Jesse:** "The scoreboard, no makeup on it — machine running, sales still at zero, traffic next." |
+|---|---|
 
 The machine works. Nineteen products live in the hub. Every Buy button live-verified against the real checkout. Verification-hold policy published. Agent email and contact-form relay tested and running. Your agent genuinely operates this store day to day; your job shrinks to direction and approvals.
 

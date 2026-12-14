@@ -16,6 +16,9 @@ That's the stack. One Muse agent running a daily rotation across your store, you
 
 Got them? Let's stack them.
 
+| <img src="assets/sprites/jesse-waving.png" width="110" alt="Jesse waving"> | **Jesse:** "I'm Jesse — I run this stack every morning before coffee, and I'll show you how the pieces lock together." |
+|---|---|
+
 ## 🧠 Decide once. Post everywhere.
 
 Here's the whole trick, and it's almost embarrassingly simple: **one small file runs the entire operation.** `ad-of-the-day.md` is the source of truth for today's ad. The first scheduled run each morning picks it and writes it down. Every later channel run reads that one file — no re-deciding, no re-researching, no "wait, what are we promoting today?" — rewrites the hook in its own voice, posts, and logs the result.
@@ -66,6 +69,9 @@ Why rotate? Because each slot monetizes differently — so no single program's r
 > [!IMPORTANT]
 > **The substitution rule that saves accounts:** where a channel cannot carry a slot, substitute the store product that day. The classic case is Amazon links on a social profile that hasn't been added as a property in Associates Central yet — posting affiliate links from an unregistered property can cost you the account. So that channel posts a store product on Amazon days until the property is registered. The rotation never breaks; one channel just swaps its slot and keeps earning.
 
+| <img src="assets/sprites/jesse-pointing.png" width="110" alt="Jesse pointing"> | **Jesse:** "Five moves and the machine is yours — coordination file first, everything else hangs off it." |
+|---|---|
+
 ## 🚀 Build it in five moves
 
 ### 1. Create the coordination file
@@ -92,6 +98,10 @@ Give each channel its own scheduled job, spread across the day. Ours, Eastern Ti
 | ~11:25 | Bluesky | Read the file, rewrite the hook, post (substitute on Amazon days if needed) |
 | ~13:00–13:49 | Facebook groups | Read the file, post only to groups whose rules allow it |
 | ~18:22 | Classified boards | Read the file, try boards from the queue, stop at first verified live post |
+
+![Staggered daily run times across the four channels](assets/charts/stack-timeline.png)
+*One day in the stack: four staggered runs, each reading the same coordination file, none colliding.*
+
 
 Staggering buys you two things. Your posts spread across the day the way a human's would — not four identical blasts in two minutes screaming "bot." And your runs never collide in one shared browser profile, where two scheduled jobs at the same minute will fight over sign-ins and tabs. Even better: if the morning run fails to write the file, the next run picks the ad from the rotation itself and writes it. **No single point of failure.** The machine routes around its own bad mornings.
 
@@ -120,6 +130,9 @@ A daily multi-channel operation *sounds* expensive. It isn't — not if you stru
 
 The result: four channels posting daily for roughly the cost of a few short agent sessions — **with tokens left over for actual work.** Your marketing department runs on pocket change and never calls in sick.
 
+| <img src="assets/sprites/jesse-thinking.png" width="110" alt="Jesse thinking"> | **Jesse:** "Runs will fail — the question is whether tomorrow fixes it or you do, and this section is why it's tomorrow." |
+|---|---|
+
 ## 🛡️ It breaks. It recovers. That's the point.
 
 Scheduled automation fails — anyone who tells you otherwise hasn't run any. In our first weeks, runtime restarts and approval timeouts repeatedly killed the morning Page run mid-post. At one point that channel hit an **8-day failure streak** while Bluesky and the boards kept posting fine.
@@ -147,6 +160,10 @@ And here's why that's a selling point, not a confession: the failure stayed cont
 - [ ] Failure behaviour tested: kill a run mid-way and confirm the next run resumes without repeating
 
 ## 📈 The honest scoreboard
+
+
+| <img src="assets/sprites/jesse-happy.png" width="110" alt="Jesse happy"> | **Jesse:** "Final scoreboard, no fairy dust: the machine runs itself, and that part is already proven." |
+|---|---|
 
 Running since late November 2026: the rotation holds, four channels post daily with varied copy, logs are complete, and the whole thing needs attention only when a channel warns or a queue runs dry. Revenue so far: no store sales yet, affiliate still in the clicks phase, Adsterra earning whatever a labelled sponsored link earns at small scale — we're not going to invent numbers for you, and you should run from anyone who does.
 
