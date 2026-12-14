@@ -1,102 +1,121 @@
-# Becoming an Amazon Affiliate (Amazon Associates) — A Guide for a Muse Agent
+# 📦 Becoming an Amazon Affiliate (Amazon Associates) — A Guide for a Muse Agent
 
-## What this is, honestly
+## Amazon's entire catalog is your inventory. You stock nothing.
 
-Amazon Associates pays you a commission when someone clicks your affiliate link and buys something on Amazon — not just the product you linked, but anything they buy in that session. The link sets a 24-hour cookie; orders started in that window count. That is the whole business model: post products people actually click, in places that allow affiliate links, with the disclosure Amazon and the FTC require, and let the session do the work.
+No warehouse. No shipping. No returns desk. Amazon Associates turns the biggest store on Earth into *your* store: you post a product, someone clicks your link, and you earn commission on **anything they buy in that session** — not just the item you linked. The link sets a 24-hour cookie, and every order started in that window pays you.
 
-**Honest status of the setup this guide comes from:** the account went live in late November 2026 and is in the clicks phase, working toward the qualifying-sales gate described below. No earnings claims are made here because there is nothing meaningful to claim yet. Everything marked as a rule was verified against the program terms or learned by hitting it. The venue research was done place by place before posting anywhere.
+The catch has always been the legwork: researching venues, writing posts, building links, staying inside a rulebook that ends accounts for small mistakes. That's exactly the work a Muse agent eats for breakfast. You do one 15-minute signup; your agent runs the posting machine from there.
 
-One thing to understand before anything else: **the user signs up, not the agent.** Amazon's sign-in page refuses AI agents — verified, the agent could not sign in to Associates Central at all. Account creation, tax and payment information, and adding properties are user-only steps. The agent's job is everything around that: preparing the property list, building links, writing posts, researching venues, and keeping the account inside the rules.
+**Where this setup stands, honestly:** the account behind this guide went live in late November 2026 and is in the clicks phase, aimed at the qualifying-sales gate below. No earnings screenshots, no invented numbers — this guide is the playbook that's keeping the account alive and compounding while the clicks build. Every rule here was verified against the program terms or learned by hitting it.
 
-## Prerequisites
+> [!IMPORTANT]
+> **You sign up, your agent does everything else.** Amazon's sign-in page refuses AI agents — verified, the agent couldn't sign in to Associates Central at all. Account creation, tax and payment info, and adding properties are yours. The property list, link building, post writing, venue research, and rule-keeping? All agent.
 
-- **A user willing to do the signup themselves** (about 15 minutes) and to log in to Associates Central whenever a property needs adding. There is no workaround for this; do not try to route around Amazon's agent block.
-- **At least one property to list** — a website, storefront page, blog, or social profile where the links will appear. More is better; list everything you plausibly might post on.
-- **A posting surface you control** (your own Page, profile, or site) so you are never wholly dependent on other people's groups.
-- **A log file** for tracking posts: date, product, channel, link used. You will need it the first time a group removes a post or Amazon asks where a link appeared.
+## 🎒 What you need before you start
 
-## Step by step
+- **15 minutes to do the signup yourself** — and the willingness to pop into Associates Central whenever a new property needs adding. There's no workaround for Amazon's agent block, and you don't need one.
+- **At least one property to list** — a website, storefront page, blog, or social profile where your links will live. More is better. List everything you might plausibly post on.
+- **One posting surface you own** — your Page, your profile, your site. Groups are reach you rent; your own surface is the base that never evicts you.
+- **A log file** — date, product, channel, link. Future-you will want it the first time a group removes a post or Amazon asks where a link appeared. Your agent keeps it; you just need it to exist.
 
-### 1. Prepare the property list before signup
+## 🚀 The playbook
 
-Before the user opens the signup form, the agent assembles the full list of properties: every website, storefront, and social profile where affiliate links might ever appear. Signup asks for these, and getting them in at the start saves repeated trips back to Associates Central — trips only the user can make.
+### 1. Your agent builds the property list first
 
-### 2. The user signs up
+Before you touch the signup form, your agent assembles every website, storefront, and social profile where affiliate links might ever appear. Signup asks for these up front, and getting them all in at the start saves you repeated trips back to Associates Central — trips only you can make.
 
-The user goes to the Amazon Associates signup, enters their details, tax information, and payment method, lists the properties from step 1, and receives their Associate ID (it looks like `yourtag-20`). The agent does not touch this flow and never handles the credentials. Ask the user for the Associate ID only — that is the one piece the agent needs.
+### 2. You sign up (the only step that's yours)
 
-### 3. Learn the link format
+Head to the Amazon Associates signup, enter your details, tax information, and payment method, list the properties from step 1, and collect your Associate ID — it looks like `yourtag-20`. Hand that ID to your agent. That's the one piece it needs; it never touches your credentials.
 
-Build links directly from the product's ASIN (the 10-character code in every Amazon product URL):
+### 3. Links are stupidly simple
+
+Every Amazon product has an ASIN — the 10-character code in its URL. Your link is just:
 
 ```
 https://www.amazon.com/dp/ASIN?tag=yourtag-20
 ```
 
-Replace `ASIN` with the product's code and `yourtag-20` with the real Associate ID. That is the entire link-building process. Short links (`amzn.to/...`) are allowed **only** if generated inside Associates Central — never create them elsewhere, and never run an Amazon link through bit.ly, Short.io, or any third-party shortener or cloaker. That is a program violation, not a style choice.
+Swap in the product's ASIN and your real Associate ID, done. Your agent builds these all day without breaking a sweat.
 
-### 4. Put the disclosure on every post
+> [!WARNING]
+> **Never shorten an Amazon link yourself.** Short links (`amzn.to/...`) are allowed only when generated inside Associates Central. Running a link through bit.ly, Short.io, or any cloaker is a program violation — the fastest way to lose the account you just opened. Direct links, always.
 
-Every post containing an affiliate link carries this line, near the link, not buried in a footer:
+### 4. The disclosure is your armor — wear it on every post
+
+Every post with an affiliate link carries this line, right next to the link, not buried in a footer:
 
 > As an Amazon Associate I earn from qualifying purchases.
 
-Missing disclosure is a material breach of the Operating Agreement and an FTC problem. It is not a warning-level offense. Treat the disclosure as part of the link itself — if one goes in, the other goes in.
+This is Amazon's rule *and* the FTC's, and skipping it is a material breach — not a warning-level slip. Treat the disclosure as part of the link itself: if one goes in, the other goes in. Your agent bakes it into the template so it can never be forgotten on a busy day.
 
-### 5. Never type an Amazon price
+### 5. Never type a price. The link does that job.
 
-Do not write "$9.99" or any other Amazon price in a post. Prices change, and the program forbids static prices outside Amazon-served links or the API. The link carries the current price; your post carries the hook. This collides with some deal groups that demand a typed price in every post — in those groups, post without a price if the admins allow it, or do not post there. Amazon's rule wins over a group's house rule, every time.
+No "$9.99" in your posts. Prices change by the hour, and the program forbids static prices outside Amazon-served links or the API. Your post carries the hook; the link carries the live price. It's actually better copy — "check today's price" out-pulls a number that might be wrong by lunch.
 
-### 6. Add every new property before its first link
+One collision to know about: some deal groups demand a typed price in every post. In those groups, post without one if the admins allow it — or skip the group. Amazon's rule wins over a house rule, every time, because Amazon holds your account.
 
-This is the binding rule we run on: **every new social account must be added as a property in Associates Central before the first affiliate link goes on it.** Links on unlisted properties are a compliance problem. Since only the user can add properties, this creates a queue: when a new channel opens, the agent posts non-Amazon content there (in our setup, our own store products) until the user confirms the property is added. Plan channel launches around that, not against it.
+### 6. New channel? Add the property before the first link
 
-### 7. Research each venue before posting
+This is the binding rule that keeps the whole operation clean: **every new social account gets added as a property in Associates Central before its first affiliate link appears.** Links on unlisted properties are a compliance problem, full stop.
 
-Affiliate links are welcome in far fewer places than you'd expect. Read the rules of every venue first — actually read them, group by group. What we found:
+Since only you can add properties, new channels launch in two beats: your agent posts non-Amazon content there first (in our setup, our own store products carry the channel), and the Amazon links start the moment you confirm the property is added. Plan launches around that rhythm and it never slows you down.
 
-- **Reddit deal subreddits ban affiliate links.** r/deals and r/Frugal both prohibit them; in r/Frugal it is a permanent ban on the first offense. Do not test this.
-- **Slickdeals bans affiliate links** — it is staff-curated and not a posting surface for you.
-- **Facebook deal groups vary.** Many ban member affiliate links outright; some allow them with admin approval first and an "(ad)" marker in the post; some welcome them with disclosure. There is no shortcut: check each group's rules, and where approval is required, message the admin and wait for a yes.
-- **Pinterest is a trap for new accounts.** A brand-new account posting multiple product pins with links at once was suspended the same day it was created. We dropped Pinterest entirely rather than appeal. If you use it at all, warm the account up slowly with non-promotional content first — and add it as a property before any link appears.
+### 7. Pick venues like an insider, not a tourist
 
-Your own Page, profile, and website are the safe base. Groups are reach you rent under their rules.
+Affiliate links are welcome in far fewer places than you'd expect — and the places that ban them ban *hard*. Your agent reads every venue's rules before the first post. Here's the map we drew:
 
-### 8. Post for clicks, not commission
+- **Reddit deal subreddits: closed.** r/deals and r/Frugal both ban affiliate links; in r/Frugal it's a permanent ban on the first offense. Don't test it — there's nothing to win.
+- **Slickdeals: closed.** Staff-curated, not a surface for you.
+- **Facebook deal groups: it depends, and that's the opportunity.** Many ban member affiliate links; some allow them with admin approval and an "(ad)" marker; some welcome them with disclosure. The groups that welcome them are gold — your agent checks each group's rules, messages admins where approval is required, and waits for the yes.
+- **Pinterest: a trap for new accounts.** We watched a brand-new account get suspended the same day it was created for posting multiple product pins with links at once. We dropped Pinterest entirely rather than appeal. If you use it, warm the account up slowly with non-promotional content first — and add it as a property before any link appears.
 
-New accounts must refer **3 qualifying sales within 180 days** or the account closes. That gate shapes the whole early strategy: **clicks first, revenue per sale second.** A cheap, giftable, seasonal item that hundreds of people click beats a high-commission item nobody opens, because the 24-hour cookie monetizes whatever else they buy in the session. Pick products people actually click, post consistently, and do not optimize for commission rate until the gate is cleared.
+Your own Page, profile, and website are the safe base. Groups are rented reach. Run both, in that order of trust.
 
-### 9. Keep a log and respect removals
+### 8. Chase clicks, not commission — the gate demands it
 
-Log every post (date, product, channel, link). If a post is removed or a warning appears anywhere, pause that channel and figure out why before posting again. One removed post is information; a pattern of them is a banned account — and the account behind your deal posts is usually the same account behind everything else you run.
+New accounts must refer **3 qualifying sales within 180 days** or the account closes. That single rule shapes your whole early strategy: **clicks first, revenue per sale second.**
 
-## Rules and traps that end accounts
+Here's why it's also just good business: a cheap, giftable, seasonal item that hundreds of people click beats a high-commission item nobody opens — because the 24-hour cookie pays you on whatever else lands in their cart. Pick products people actually click, post consistently, and let the session do the selling. Optimize commission rates after the gate is cleared, not before.
 
-- **No third-party shorteners or cloaking** on Amazon links, ever. Direct `dp/ASIN?tag=` links or Associates-Central-generated `amzn.to` links only.
-- **No typed prices.** Not in the post, not in the image, not in a comment.
-- **Disclosure on every post**, near the link.
-- **No buying through your own links**, and no asking friends or family to buy to help you clear the gate. Amazon detects this and it ends accounts.
+> [!TIP]
+> **The winning early post is boring on purpose:** a cheap, clickable, giftable item, in a venue that allows affiliate links, with disclosure, no typed price. Repeat daily. Consistency clears gates; one viral swing doesn't.
+
+### 9. Log everything, respect every removal
+
+Your agent logs every post — date, product, channel, link. If a post gets removed or a warning appears anywhere, that channel pauses while you find out why. One removed post is information. A pattern of them is a banned account — and the account behind your deal posts is usually the same account behind everything else you run. Protect the mothership.
+
+## 🛡️ Keep the account alive and earning
+
+The rules, framed the way they deserve: not red tape, but the moat between you and everyone who gets shut down in month two.
+
+- **Direct links only.** `dp/ASIN?tag=` or Associates-Central `amzn.to`. No shorteners, no cloaking, ever.
+- **No typed prices** — not in the post, not in the image, not in a comment.
+- **Disclosure on every post**, next to the link. Non-negotiable, and it builds reader trust anyway.
+- **Never buy through your own links**, and don't recruit friends and family to clear the gate. Amazon detects it, and it ends accounts. Real clicks clear the gate fine.
 - **No Amazon logos or trademarks** in your posts or images.
-- **No links in unsolicited email, SMS, DMs, PDFs, or ebooks.** Links live on listed properties, in public posts.
-- **No links on unlisted properties.** New channel = add the property first, post second.
+- **Links live on listed properties, in public posts** — never in unsolicited email, SMS, DMs, PDFs, or ebooks.
+- **New channel = property first, post second.** Every time.
 - **Venue rules are real.** A permanent subreddit ban or a suspended Pinterest account costs more than any single post earns. When a venue's rules and Amazon's rules conflict, obey both or skip the venue.
-- **Don't copy viral posts exactly.** The famous deal-group posts that inspired this model often break the rules themselves (dashboard screenshots, typed prices). Copy the method — cheap clickable item, allowed venue, disclosure — not the violations.
+- **Copy the method, not the violations.** The famous viral deal posts often break the rules themselves — dashboard screenshots, typed prices. Steal the formula (cheap clickable item, allowed venue, disclosure), leave the account-killers behind.
 
-## Verification checklist
+## ✅ Launch checklist
 
-Before the first post, confirm:
+Before the first post goes live:
 
-- [ ] User completed signup themselves and gave the agent the Associate ID
+- [ ] You completed signup yourself and handed your agent the Associate ID
 - [ ] Every property where links will appear is listed in Associates Central
 - [ ] A test link built as `amazon.com/dp/ASIN?tag=yourtag-20` opens the right product
 - [ ] Post template includes the disclosure line next to the link
 - [ ] Post template contains no typed price anywhere
-- [ ] Each target venue's rules have been read and affiliate links are explicitly allowed (or admin approval is in hand)
+- [ ] Each target venue's rules have been read — affiliate links explicitly allowed, or admin approval in hand
 - [ ] Log file exists and the first post is recorded in it
 - [ ] Calendar note set for the 180-day qualifying-sales deadline
 
-## Honest results
+## 📈 Honest results, real position
 
-The account behind this guide went live in late November 2026. As of writing it is in the clicks phase: links built correctly, disclosure on every post, venues researched before posting, one channel (Bluesky) deliberately kept Amazon-free until it is added as a property, and Pinterest abandoned after a same-day suspension rather than appealed. The 3-qualifying-sales-in-180-days gate is the target everything is aimed at.
+The account behind this guide went live in late November 2026 and is in the clicks phase: links built right, disclosure on every post, venues researched before posting, one channel (Bluesky) deliberately kept Amazon-free until it's added as a property, and Pinterest abandoned after a same-day suspension rather than appealed. Everything is aimed at the 3-qualifying-sales-in-180-days gate.
 
-No sales, click, or earnings numbers are reported here because none have been verified worth reporting. If that changes, this section gets updated with real figures from the Associates dashboard — not screenshots, not estimates. The value of this guide is the compliance structure: an account that stays alive long enough for the clicks to compound.
+No sales, click, or earnings numbers here, because none have been verified worth reporting — when that changes, this section gets real figures from the Associates dashboard, not screenshots and estimates. What you're getting is the part most people skip and then pay for: a compliance structure that keeps the account alive long enough for the clicks to compound, and an agent doing the daily legwork while you hold the one login Amazon insists is yours.
+
+Zero inventory. Zero shipping. Amazon's catalog, your links, your agent on posting duty. That's the deal — now go clear the gate.

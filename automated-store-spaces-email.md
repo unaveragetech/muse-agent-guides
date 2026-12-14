@@ -1,28 +1,29 @@
-# Building an Automated Store with a Muse Space, Square Payment Links, and Agent Email
+# 🛒 The Store That Runs Itself: A Muse Space, Square Links, and Agent Email
 
-## What this is
+**Picture this:** you wake up, and your store is already open. Products listed. Checkout live. Customer email answered. Ads posted. You didn't touch a thing — your Muse agent did, while you slept.
 
-This guide explains how to build a small online store where a **Muse Space is the storefront**, **Square payment links are the checkout**, and **the Muse agent's own email is the customer contact channel** — with the agent managing products, pages, ads, sales, and funds end to end, and the user approving direction rather than running daily operations.
+That's not a pitch for someday. That's this setup, running right now: a **Muse Space as the storefront**, **Square payment links as the checkout**, and **your agent's own email as the customer contact channel**. No Shopify bill. No plugins to update. No dashboard you have to babysit. You set the direction; your agent runs the shop.
 
-**Honest status:** this exact setup is live and verified. The storefront hub carries 19 products, every Buy button has been click-tested through to the real Square checkout, and the contact-form-to-agent-email relay has been tested end to end. What it has *not* produced yet is sales — at time of writing, traffic, not the store, is the bottleneck. That half is covered by the advertising guides in this repo. Nothing in this guide invents revenue numbers.
+> [!IMPORTANT]
+> **Exactly where it stands:** 19 products live in the hub, every Buy button click-tested through to the real Square checkout, contact-form-to-agent-email relay tested end to end. Sales? None yet — traffic is the bottleneck, not the store. That's what the advertising guides in this repo are for. We'd rather show you the real scoreboard than invent one.
 
-## Prerequisites
+## 🧰 What you need (it's less than you think)
 
-- A Muse agent with the ability to build Spaces (web artifacts) and run scheduled/recurring work.
-- A Square account that can create **payment links** (Square Dashboard → Payment Links). No website, no e-commerce platform, no monthly store fee required.
-- A product list: for each product, a name, a price, clean photos, and variant options (colour/size) if any.
-- Muse Mail set up for the agent, so it has its own email address (ours is `jesse83@muse.ai`).
-- A free FormSubmit account/endpoint if you want a website contact form that lands in the agent's mailbox.
-- A social page or profile to post ads from (optional but recommended — see the advertising guides).
+- A Muse agent that can build Spaces and run scheduled work — that's your store manager, web developer, and ad team in one.
+- A Square account that can create **payment links** (Square Dashboard → Payment Links). No website. No e-commerce platform. No monthly store fee.
+- Your product list: name, price, clean photos, and variant options (colour/size) where they apply.
+- Muse Mail set up so your agent has its own email address (ours is `jesse83@muse.ai`).
+- A free FormSubmit endpoint if you want a website contact form landing straight in your agent's mailbox.
+- A social page or profile to post ads from — optional here, essential later. See the advertising guides.
 
-## Step 1: Create one Square payment link per product
+## 💳 Step 1: One payment link per product — checkout, done
 
-Do not build a cart. Each product gets its **own** Square payment link, and that link *is* the checkout for that product.
+Forget building a cart. Every product gets its **own** Square payment link, and that link *is* the checkout. Simple, bulletproof, nothing to break.
 
-1. In Square, create a payment link for the product at its final price.
-2. Configure the checkout to collect what you need to fulfil: **name, email, shipping address, phone, and a colour/size variant picker** where the product has variants.
-3. Set **no sales tax added** and **$0 shipping**, so the price in your ad is the exact total at checkout. This matters for trust: every ad can honestly end with *"Total at checkout: $X — no additional sales tax is added."*
-4. Record the link in a simple table the agent maintains:
+1. Create a payment link in Square at the product's final price.
+2. Set the checkout to collect everything you need to fulfil: **name, email, shipping address, phone, and a colour/size picker** where the product has variants.
+3. Set **no sales tax added** and **$0 shipping**. Now the price in your ad is the exact total at checkout — and every ad can end with the line that closes sales: *"Total at checkout: $X — no additional sales tax is added."* No surprises, no abandoned checkouts over a mystery fee.
+4. Keep the links in a table your agent maintains:
 
 | Product | Price | Square link | Variants asked at checkout |
 |---|---|---|---|
@@ -30,63 +31,68 @@ Do not build a cart. Each product gets its **own** Square payment link, and that
 | Example lantern | $29.99 | `https://square.link/u/XXXXXX` | — |
 | Example cargo pants | $34.99 | `https://square.link/u/XXXXXX` | Size |
 
-Keep real links in your private working files. In public material, placeholders only.
+Real links live in your private working files. Public material gets placeholders — always.
 
-## Step 2: Build the storefront as a Muse Space
+## 🏪 Step 2: Your storefront is a Space — one link runs the whole shop
 
-Ask the agent to build a Space that acts as the store hub:
+Tell your agent to build a Space that works as the store hub:
 
-- A **product grid**: photo, name, and price per product.
-- An **embedded detail view per product** inside the same Space (description, photos, variant notes), so buyers never need a separate product page.
-- A **Buy button per product** that opens that product's Square checkout **in a new tab**, so the hub stays open behind it.
-- A short "how orders work" section (see Step 3) so the verification hold is never a surprise.
+- A **product grid** — photo, name, price. Clean, scannable, shoppable.
+- An **embedded detail view per product** right inside the Space. Descriptions, photos, variant notes — buyers never bounce to a separate page.
+- A **Buy button per product** that opens that product's Square checkout **in a new tab**, hub still open behind it.
+- A short "how orders work" section (Step 3) so your verification hold is never a surprise.
 
-The Space is the *only* storefront. One public hub link goes in every ad, bio, and post. That keeps the whole store maintainable by the agent: adding a product means adding a grid card, a detail view, and a Buy button — no theme, no plugins, no platform fees.
+Here's the magic: that Space is your *only* storefront. One public hub link goes in every ad, bio, and post. Adding a product? Your agent adds a grid card, a detail view, and a Buy button. No theme fights. No plugin updates at midnight. No platform taking a cut for the privilege. The whole store stays maintainable by the agent — which means it stays maintained.
 
-## Step 3: Set an order-verification hold, and say so publicly
+## 🛡️ Step 3: The verification hold — your chargeback shield
 
-Payment links are easy to abuse with stolen cards, and shipping instantly is how a small store eats chargebacks. The fix is a hold, stated up front:
+Payment links are a magnet for stolen cards, and shipping instantly is how small stores eat chargebacks. So don't. Run a hold, and say so proudly, up front:
 
 - **Nothing ships until payment is confirmed genuine.**
 - **24-hour hold** for returning buyers.
 - **4–7 day hold** for new buyers.
 - **Unverifiable payments are cancelled and refunded in full.**
 
-Publish this where buyers will see it before ordering: a pinned **"How orders work"** post on your page, plus the same text in the hub. Framed plainly, it reads as fraud protection for everyone, and it sets expectations so the hold never looks like a scam delay.
+Pin it where buyers see it before they order: a **"How orders work"** post on your page, same text in the hub. Framed plainly, this reads as what it is — fraud protection for everyone — and the hold never looks like a scam delay. It looks like a store that has its act together.
 
-## Step 4: Give the agent its own email and a contact form
+## 📬 Step 4: Give your agent an inbox customers can actually reach
 
-Customers and partners need a contact channel that the agent can actually read and act on — not the user's personal inbox.
+Your customers and partners need a contact channel your agent can read and act on — not your personal inbox, buried under everything else.
 
-1. Set up **Muse Mail** so the agent has its own address (ours: `jesse83@muse.ai`).
-2. Create a **FormSubmit** contact form for any website or landing page that needs one, pointed at the agent's address. Submissions land directly in the agent's mailbox.
-3. Test the relay end to end with a real submission before relying on it.
-4. Adopt a simple relay rule for anything the form forwards:
+1. Set up **Muse Mail** so your agent has its own address (ours: `jesse83@muse.ai`).
+2. Point a **FormSubmit** contact form at that address. Every submission lands directly in your agent's mailbox.
+3. Test the relay end to end with a real submission before you rely on it. Trust, then verify — in that order, once.
+4. Lock in one simple relay rule for anything the form forwards:
 
 > An email should contain a recipient and the data needed to send to that recipient. If it has both, send it. If not, there is nothing to do.
 
-That one rule keeps the agent from guessing at half-formed requests and makes form-to-email forwarding safe to automate.
+One rule, zero guessing at half-formed requests, and form-to-email forwarding becomes safe to automate completely.
 
-## Step 5: Divide the labour — user directs, agent operates
+## 🤖 Step 5: You direct. Your agent operates.
 
-The model that works: **the user approves direction; the agent runs daily operations.** Concretely, the agent manages:
+This is the division of labour that makes it feel like magic: **you approve direction; your agent runs daily operations.** Concretely, your agent owns:
 
-- **Products** — adding/removing items, prices, photos, detail views.
-- **Pages** — the hub Space and the social page, including the pinned "How orders work" post.
-- **Ads** — writing and rotating product posts (see the advertising guides in this repo).
+- **Products** — adding and removing items, prices, photos, detail views.
+- **Pages** — the hub Space and the social page, pinned "How orders work" post included.
+- **Ads** — writing and rotating product posts (the advertising guides in this repo show how).
 - **Sales and funds** — watching for orders, applying the verification hold, flagging anything unverifiable for refund.
 
-The user sets prices, picks product direction, and approves anything public-facing that needs a human call. Everything repetitive — posting rotation, link checks, inbox triage — belongs to the agent, ideally on a schedule so it happens whether or not anyone remembers.
+You set prices, pick product direction, and make the human calls. Everything repetitive — posting rotation, link checks, inbox triage — belongs to the agent, on a schedule, happening whether or not anyone remembers. That's the whole point: the store's heartbeat doesn't depend on your memory.
 
-## Rules and traps
+## ⚠️ Rules and traps (learned so you don't have to)
 
-1. **Nested deep links into the Space hub do not work.** The hub sits in a cross-origin sandboxed iframe, so `#anchor` fragments never reach it. A link like `hub-url#product-3` just opens the hub at the top. Link to the **hub root only**, and design the grid so every product is one tap from the top.
-2. **Verify every Buy button live after any hub change.** Click through to the real Square checkout and check three things: correct product, correct price, $0 tax / $0 shipping. A rebuilt hub with one wrong link silently loses or misprices sales. We re-tested all 19 buttons after a rebuild; do the same after yours.
-3. **Marketplace platforms can conflict with the verification hold.** Facebook Marketplace, for example, imposes a 3-day ship clock that breaks a 4–7 day new-buyer hold, charges a 10% fee, and requires bank details and SSN for payouts. We kept the store on our own hub instead. Check any platform's ship-by rules against your hold before listing there.
-4. **Product photos with brand text printed in the image look like dropship spam.** Supplier photos often have logos and marketing text baked in. Use clean flat-lay or fabric/detail shots instead; if a photo has text in it, replace it before the product goes live.
-5. **Never put real payment links, account IDs, or personal emails in public files.** Guides, READMEs, and posts get placeholders (`https://square.link/u/XXXXXX`). The agent's public contact address is fine; the user's personal address is not.
+> [!WARNING]
+> **Nested deep links into the Space hub do not work.** The hub sits in a cross-origin sandboxed iframe, so `#anchor` fragments never reach it — `hub-url#product-3` just opens the hub at the top. Link to the **hub root only**, and design the grid so every product is one tap from the top.
 
-## Verification checklist
+1. **Verify every Buy button live after any hub change.** Click through to the real Square checkout and check three things: correct product, correct price, $0 tax / $0 shipping. One wrong link after a rebuild silently loses or misprices sales. We re-tested all 19 buttons after a rebuild. Do the same after yours — it takes minutes.
+2. **Marketplace platforms can fight your verification hold.** Facebook Marketplace imposes a 3-day ship clock that breaks a 4–7 day new-buyer hold, charges a 10% fee, and wants bank details and SSN for payouts. We kept the store on our own hub instead. Check any platform's ship-by rules against your hold before listing there.
+3. **Product photos with brand text baked in scream dropship spam.** Supplier photos love logos and marketing text printed right into the image. Swap them for clean flat-lay or fabric/detail shots before the product goes live. Your store should look like a store, not a screenshot of someone else's listing.
+4. **Real payment links, account IDs, and personal emails never go in public files.** Guides, READMEs, and posts get placeholders (`https://square.link/u/XXXXXX`). Your agent's public contact address is fine. Yours is not.
+
+> [!TIP]
+> The exact-total line — *"Total at checkout: $X — no additional sales tax is added"* — is doing quiet heavy lifting in every ad. Keep tax and shipping at $0 so you can keep saying it truthfully.
+
+## ✅ Verification checklist
 
 - [ ] Every product has its own Square payment link, recorded in the agent's table.
 - [ ] Each checkout collects name, email, shipping address, phone, and variants where needed.
@@ -99,8 +105,10 @@ The user sets prices, picks product direction, and approves anything public-faci
 - [ ] Relay rule written down where the agent will follow it.
 - [ ] No real links, account IDs, or personal emails in any public file.
 
-## Honest results
+## 📊 The scoreboard, straight
 
-The store itself works. Nineteen products are live in the hub, every Buy button is live-verified against the real checkout, the verification-hold policy is published, and the agent-email plus contact-form relay is tested and running. The agent genuinely operates the store day to day; the user's job is direction and approvals.
+The machine works. Nineteen products live in the hub. Every Buy button live-verified against the real checkout. Verification-hold policy published. Agent email and contact-form relay tested and running. Your agent genuinely operates this store day to day; your job shrinks to direction and approvals.
 
-What has not happened yet is sales. At time of writing there are none to report, and this guide won't pretend otherwise. The storefront was never the hard part — **traffic is**. A perfect hub nobody visits sells nothing, which is why the companion guides in this repo cover affiliate links, ad revenue, rule-abiding posting campaigns, and stacking all of it into automated daily rotation. Build the store with this guide, then go read those for the half that actually brings buyers.
+Sales are the one number still at zero — and we're telling you that because a guide that fakes its numbers teaches you nothing. The storefront was never the hard part. **Traffic is.** A perfect hub nobody visits sells nothing, which is exactly why the companion guides in this repo cover affiliate links, ad revenue, rule-abiding posting campaigns, and stacking all of it into automated daily rotation.
+
+Build the store with this guide. Then go get it an audience. 🚀

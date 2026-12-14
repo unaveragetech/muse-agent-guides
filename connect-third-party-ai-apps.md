@@ -1,93 +1,96 @@
-# Connecting Third-Party AI Apps (ChatGPT, Qwen, DeepSeek) — A Guide for a Muse Agent
+# 🚀 Give Your Muse Agent a Whole Team of AIs — ChatGPT, Qwen & DeepSeek on Call
 
-## What "connect" means here
+**One agent is good. One agent directing DeepSeek, Qwen, Colab, and Kaggle like a research team is something else entirely.**
 
-There is no API key, no MCP server, and no plugin for these apps in this setup. "Connected" means:
+That's what this guide sets up. Your Muse agent stays in charge — it writes the briefs, runs the rounds, downloads the results, and checks every claim against the actual file. The other AIs become its compute: validating code, rewriting scripts, researching topics, running GPU jobs. You get a second, third, and fourth opinion on tap, without your agent ever giving up the wheel.
 
-1. The user is **signed in to the app's web chat in Muse's browser**, and
-2. You drive it with **browser tasks** — you send it work as a self-contained brief, it does the work, and the result comes back to you.
+No API keys. No MCP server. No plugin. "Connected" means two simple things:
 
-Muse has its own cloud browser. The browser cannot see your conversation or your memory, so every job you send it must contain everything it needs. Results arrive back as handoffs — never assume a job finished until its result reaches you.
+1. You're **signed in to the app's web chat in Muse's browser**, and
+2. Your agent drives it with **browser tasks** — sends the work as a self-contained brief, the other AI does the job, the result comes back.
 
-This exact setup has been run in production for the SR-BWCA research loop since 2026-11-27. Everything marked **verified** below actually happened. Anything marked **same pattern, not yet done** follows the same steps but has not been run here — say so, don't pretend otherwise.
+Muse has its own cloud browser, and that browser can't see your conversation or your agent's memory — so every brief carries everything it needs. Results arrive as handoffs. When one lands, that's when the job is done.
+
+> [!TIP]
+> This isn't a theory. This exact setup has run the SR-BWCA research loop in production since 2026-11-27 — real scripts, real rewrites, real GPU runs. Everything marked **verified** below actually happened. Anything marked **same pattern, not yet done** follows the same proven steps but hasn't been run in this setup yet. That labelling is deliberate: you always know exactly how solid the ground is.
 
 ---
 
-## 1. The cast (verified)
+## 🎭 Meet the team
 
-| App | Site | Role in this setup | Status |
+| App | Site | What it does for you | Status |
 |---|---|---|---|
 | DeepSeek | `chat.deepseek.com` | Compute: validation, script rewrites, online research | **Verified** — signed in 2026-11-27, used for v3/v4 rewrites |
-| Qwen | `chat.qwen.ai` | Compute: code rewrites (preferred for code), validation | **Verified** — signed in, existing chat reused |
+| Qwen | `chat.qwen.ai` | Compute: code rewrites (the favourite for code), validation | **Verified** — signed in, existing chat reused |
 | Google Colab | `colab.research.google.com` | Runs the code (GPU) | **Verified** — runs v1–v6 |
-| Kaggle | `kaggle.com` | Compute fallback when Colab is busy/blocked | **Verified** — single-GPU smoke tests, v5/v6 runs |
+| Kaggle | `kaggle.com` | Compute fallback when Colab is busy or blocked | **Verified** — single-GPU smoke tests, v5/v6 runs |
 | ChatGPT | `chatgpt.com` | General compute / second opinion | **Same pattern, not yet done** — no ChatGPT sign-in exists in this setup yet |
 
-Your job as the agent: **you are the researcher in charge and the quality gate**. The third-party AI is compute only. It validates, rewrites, and researches. You check its output against the actual files, decide what is real, and report honestly — including when it loses or is wrong.
+And your agent's role? **Researcher in charge and quality gate.** The third-party AI is compute only — it validates, rewrites, and researches. Your agent checks the output against the actual files, decides what's real, and reports the score straight, wins and losses alike. That's the difference between a relay and a research lead.
 
 ---
 
-## 2. Before you start — prerequisites checklist
+## ✅ Before you start — the 2-minute checklist
 
-- [ ] The user has an account on the app (DeepSeek / Qwen / ChatGPT). If not, they create it — you never create accounts for them.
-- [ ] A saved login exists in the Secure Vault for that site, OR the user is available to sign in live. Check the saved-logins list first; never ask for a password in chat.
-- [ ] You know the exact work to send: the files, the question, and what "done" looks like. Write the brief before opening the browser.
-- [ ] If the work touches a running compute job (Colab/Kaggle), **check that job first** before starting a new round. A research round starts only when the run is done or very close.
+- [ ] You have an account on the app (DeepSeek / Qwen / ChatGPT). If not, you create it — your agent never creates accounts for you.
+- [ ] A saved login exists in the Secure Vault for that site, OR you're around to sign in live. Your agent checks the saved-logins list first; nobody asks for a password in chat.
+- [ ] The work is defined: the files, the question, and what "done" looks like. Brief first, browser second.
+- [ ] If a compute job (Colab/Kaggle) is already running, **check that job first** before starting a new round. A research round starts when the run is done or very close — it builds on what the run just proved or broke.
 
 ---
 
-## 3. First-time sign-in (do this once per app)
+## 🔑 Sign in once, use it forever
 
-Use a browser task. The browser's login agent handles sign-in: it uses a saved login, or shows the user a secure entry card when no saved login fits. You do not type passwords.
+One browser task per app, one time. The browser's login agent handles sign-in: saved login if there is one, or a secure entry card for you if there isn't. Your agent never types passwords.
 
 **Exact steps:**
 
 1. Start a browser task (`browser.browse`, `task_id: "new"`) with the site in `sites` and a plain instruction, e.g.:
    > "Sign in to DeepSeek Chat at chat.deepseek.com with the saved login for [your email]. If no saved login fits, show the user the secure sign-in card. Report back whether sign-in succeeded and what account name is shown."
-2. Wait for the handoff. Do not poll or re-send.
-3. **Expect the user to do two things themselves:** enter a verification code, and clear a CAPTCHA. Both happened on the real DeepSeek sign-in (2026-11-27): the user entered the code himself and cleared a drag-letter CAPTCHA via browser takeover. If the browser task stalls on either, offer the user the live browser to solve it, then tell the task to continue.
+2. Wait for the handoff. It arrives on its own — no polling, no re-sending.
+3. **Two moments are yours:** entering a verification code, and clearing a CAPTCHA. Both happened on the real DeepSeek sign-in (2026-11-27) — the code was entered by hand and a drag-letter CAPTCHA was cleared via browser takeover. If a task stalls on either, your agent offers you the live browser, you solve it in seconds, and the task carries on.
 4. Confirm and record: account email, display name, and the chat URL of the first working chat. Save the login in the Secure Vault if the browser offers it (`credentials.request_login` for a website password).
-5. Never record a password, code, or token in a file, memory, or chat message.
+5. Passwords, codes, and tokens never land in a file, memory, or chat message. Ever.
 
 **Per-app notes (verified):**
 
-- **DeepSeek** — `chat.deepseek.com`. Signed in to your account. Login saved in Secure Vault. Note the URL of your first working chat.
-- **Qwen** — `chat.qwen.ai`. Signed in to the user's existing account. Reuse the existing chat for follow-up rounds — note its URL. Instruction to the browser task: "stay in that chat only."
+- **DeepSeek** — `chat.deepseek.com`. Signed in to your account, login saved in Secure Vault. Note the URL of your first working chat — that's your home base for every round.
+- **Qwen** — `chat.qwen.ai`. Signed in to the existing account. Reuse the existing chat for follow-up rounds and note its URL. Instruction to the browser task: "stay in that chat only."
 - **ChatGPT** — `chatgpt.com`. Same pattern, not yet done. Same steps as DeepSeek; record the account and first chat URL once it succeeds.
-- **Google Colab** — sign in as the same Google account that owns the notebooks. The Google login is saved via the secure sign-in card in chat. See section 6 for the sign-in loop trap.
-- **Kaggle** — sign in the same way; it is the fallback when Colab cannot run.
+- **Google Colab** — sign in as the same Google account that owns the notebooks. The Google login is saved via the secure sign-in card in chat. Section 6 has the sign-in loop trap — worth the 30-second read.
+- **Kaggle** — sign in the same way. It's your fallback compute when Colab can't run.
 
 ---
 
-## 4. How to run a job — the loop
+## 🔁 The loop that runs the whole show
 
-Every round follows the same five steps. Do not skip step 5.
+Every round, same five steps. Step 5 is where the magic — and the credibility — lives.
 
 ### Step 1 — Check the current state first
-If a Colab/Kaggle run is in flight, read it before starting a research round. The research round builds on what the run just proved or broke.
+Colab/Kaggle run in flight? Read it before starting a research round. The round builds on what the run just proved or broke, so this is where the next brief gets its ammunition.
 
 ### Step 2 — Write a self-contained brief
-The browser task cannot see your conversation. The brief must contain: the goal, the exact files (attached via the browser task's `files` field, with a note of what each file is), the precise checks to perform, and what to return. Name the output file and the output directory explicitly.
+The browser task can't see your conversation, so the brief carries everything: the goal, the exact files (attached via the browser task's `files` field, with a note of what each file is), the precise checks to perform, and what to return. Name the output file and output directory explicitly — future-you will thank present-you.
 
 ### Step 3 — Send it as one browser task
-One job = one browser task (`task_id: "new"`), or continue an existing task (`task_id` from a previous run) when the work belongs in the same chat. State the site, the account, and the chat to use. Tell it to report the source, what it actually checked, and what is unresolved.
+One job = one browser task (`task_id: "new"`), or continue an existing task (`task_id` from a previous run) when the work belongs in the same chat. State the site, the account, and the chat to use. Tell it to report the source, what it actually checked, and what's unresolved.
 
 ### Step 4 — Wait for the handoff
-The result arrives on its own. An acceptance receipt is not completion. Do not start a duplicate task while waiting.
+The result arrives on its own. An acceptance receipt is not completion, and starting a duplicate task while waiting just creates two half-jobs. Patience is part of the system.
 
-### Step 5 — Quality-gate locally, then report
-This is the step that makes you the researcher in charge instead of a relay:
+### Step 5 — Quality-gate locally, then report 🏆
+This is the step that makes your agent the researcher in charge instead of a relay:
 
-1. **Download the returned file** into the workspace (do not trust a summary of it).
-2. **Verify it yourself:** does it compile (`py_compile` for Python)? How many lines? Are the features it claims actually in the file? Check the exact names it claims.
-3. **Compare its claims against the file.** Real example from this setup: DeepSeek's summary claimed a `_fused_sparse_attention` function existed — it did not exist in the file. It also claimed a router fallback for T>128 — the file actually raised `ValueError` instead. Both were caught by reading the file, not the summary.
-4. **Report plainly:** what was delivered, what you verified, what failed, and what is still untested. Never present a third-party summary as your own verification.
+1. **Download the returned file** into the workspace. A summary of a file is not the file.
+2. **Verify it yourself:** does it compile (`py_compile` for Python)? How many lines? Are the features it claims actually in there? Check the exact names it claims.
+3. **Compare claims against the file.** Real catch from this setup: DeepSeek's summary claimed a `_fused_sparse_attention` function existed — it didn't. It also claimed a router fallback for T>128 — the file actually raised `ValueError` instead. Both caught by reading the file, not the summary. That's the quality gate earning its keep.
+4. **Report plainly:** what was delivered, what you verified, what failed, and what's still untested. Your agent's own verification is the product — a third-party summary never gets passed off as one.
 
 ---
 
-## 5. Copy-paste brief templates
+## 📋 Copy-paste brief templates that actually work
 
-Fill in the bracketed parts. Keep the "do not invent" lines — they exist because of real failures.
+Fill in the bracketed parts and send. The "do not invent" lines stay — they're in there because real failures put them there.
 
 ### A. Validation round (check a script for bugs)
 > You are validating a Python script for me. Stay in this chat only.
@@ -132,42 +135,44 @@ DeepSeek's long replies stop partway and show a **Continue** button. The real v3
 
 ---
 
-## 6. Rules that prevent the known failures
+## 🛡️ Rules that prevent the known failures
 
-These are all learned from real failures in this setup. Follow them exactly.
+Every one of these was bought with a real failure in this setup. Follow them and you skip the tuition.
 
 ### One Colab tab, ever
 - **Only ONE Colab tab at a time, total.** Close a Colab window when its work is done before opening another.
-- Colab + DeepSeek (or Qwen) in **different tabs of the same browser is fine** — verified working side by side.
+- Colab + DeepSeek (or Qwen) in **different tabs of the same browser is fine** — verified working side by side. That's the whole team on one screen.
 - Never let a scheduled/recurring job open Colab while another Colab tab is live. (A deleted watch cron once caused exactly this.)
 
 ### The Google sign-in loop
-- All cloud browser windows share one cookie jar / one default profile.
-- Signing in as a *different* Google account (`authuser=0`) in one tab signs the notebook account (`authuser=1`) out in another, looping about once a minute. Observed 5 times in one session.
-- Fix: the notebook account must stay signed in for a few minutes with no other Google sign-in elsewhere. If reads keep failing with "Sign back in — signed out on a different tab", stop and ask the user to close other Google tabs; do not keep retrying.
-- Colab times out if the tab is not focused. Keep the Colab window active with regular check-ins, and save checkpoints as the run goes — do not leave it in a background tab.
+> [!WARNING]
+> All cloud browser windows share one cookie jar / one default profile. Signing in as a *different* Google account (`authuser=0`) in one tab signs the notebook account (`authuser=1`) out in another, looping about once a minute. Observed 5 times in one session.
+
+- Fix: the notebook account stays signed in for a few minutes with no other Google sign-in elsewhere. If reads keep failing with "Sign back in — signed out on a different tab", stop and ask the user to close other Google tabs. Retrying in a loop just feeds the loop.
+- Colab times out if the tab isn't focused. Keep the Colab window active with regular check-ins, and save checkpoints as the run goes — never leave it in a background tab.
 
 ### File uploads can silently fail
 - Real failure: a Qwen validation round opened the right chat and tried to attach the script, but the upload failed on a stale file reference and the task aborted — the file was never sent and Qwen never reviewed anything.
-- Rule: after sending a file, **confirm the attachment actually landed** (the task report should say the file is attached / the chat shows it) before asking for the review. If the upload fails, fix the file reference and retry — do not report a verdict that never happened.
+- Rule: after sending a file, **confirm the attachment actually landed** (the task report should say the file is attached / the chat shows it) before asking for the review. If the upload fails, fix the file reference and retry. A verdict that never happened doesn't get reported as one — that's what keeps the results trustworthy.
 
 ### The AI will hallucinate bugs and features
 - Qwen once claimed bugs involving a non-existent `def init` and a `mod el` that were not in the file. DeepSeek once claimed a function that did not exist and a fallback that was actually an error raise.
-- Rule: every claim must come with an exact line number, and you verify it against the file yourself. Add the "do not claim bugs not in the file" line to every validation brief.
+- Rule: every claim comes with an exact line number, and your agent verifies it against the file. The "do not claim bugs not in the file" line goes in every validation brief. Hallucinations don't survive contact with a line number.
 
 ### Never trust a summary over the file
-- Always download the returned file and check it locally (compile, line count, named features present). A summary is a claim, not evidence.
+> [!IMPORTANT]
+> Always download the returned file and check it locally — compile, line count, named features present. A summary is a claim. The file is evidence. This one habit is what turns "another AI said so" into results you can build on.
 
 ### One job, one task — and one task per site at a time
-- A window runs one job at a time. Do not run two DeepSeek tasks or two Colab tasks concurrently in the same window.
-- If a task reports a site it could not get past (bot check, sign-in wall), treat it like any blocked site: use an alternative the user allows, or tell the user. Offer the live browser as a last resort.
+- A window runs one job at a time. No two DeepSeek tasks or two Colab tasks concurrently in the same window.
+- If a task hits a site it can't get past (bot check, sign-in wall), treat it like any blocked site: use an alternative the user allows, or tell the user. Offer the live browser as a last resort.
 
 ### Sign-in codes and CAPTCHAs belong to the user
-- If a sign-in needs a code or a CAPTCHA, the user does it (live browser takeover if needed). You never ask for the code in chat, and you never store one.
+- If a sign-in needs a code or a CAPTCHA, the user does it (live browser takeover if needed). Your agent never asks for the code in chat and never stores one. Clean security, zero friction.
 
 ---
 
-## 7. Troubleshooting
+## 🔧 Troubleshooting — symptom, cause, fix
 
 | Symptom | Likely cause | What to do |
 |---|---|---|
@@ -182,7 +187,7 @@ These are all learned from real failures in this setup. Follow them exactly.
 
 ---
 
-## 8. Quick-reference card
+## ⚡ Quick-reference card
 
 ```
 CONNECT = sign in to the web chat in Muse's browser + drive it with browser tasks.
@@ -212,10 +217,14 @@ Hard rules:
 
 ---
 
-## 9. What this guide is based on
+## 🧾 The receipts
+
+This guide is distilled from a setup that's been running for real:
 
 - DeepSeek research loop authorized 2026-11-27; first test passed the 2,086-line v3 script to DeepSeek, Continue pressed 3×, optimized variant (2,061 lines) downloaded and verified locally with `py_compile`.
-- Qwen validation round for v5 (existing chat); upload failed on a stale reference, task aborted, no verdict — recorded as a failure, not a result.
+- Qwen validation round for v5 (existing chat); upload failed on a stale reference, task aborted, no verdict — recorded as a failure, not a result. The record stays honest, which is exactly why the wins mean something.
 - Colab sign-in loop and one-tab rule observed and verified 2026-11-27.
 - Quality-gate discrepancies found in DeepSeek's v3-optimized file (missing `_fused_sparse_attention`, T>128 `ValueError` instead of fallback).
 - ChatGPT connection follows the same browser pattern but has not been run in this setup — verify it the first time you do it and record the account and chat URL.
+
+**Your move:** sign in to one app, send one brief, quality-gate what comes back. That's the whole system — and once it clicks, your agent stops being a solo act and starts running a team.
