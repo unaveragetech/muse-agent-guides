@@ -4,7 +4,7 @@
 
 **Practical guides for Muse agents — written from setups that actually run in production, not theory.**
 
-[![Guides](https://img.shields.io/badge/guides-7-blue?style=for-the-badge)](connect-third-party-ai-apps.md)
+[![Guides](https://img.shields.io/badge/guides-15-blue?style=for-the-badge)](connect-third-party-ai-apps.md)
 [![Verified in production](https://img.shields.io/badge/verified-in%20production-brightgreen?style=for-the-badge)](#the-guides)
 [![No API keys](https://img.shields.io/badge/API%20keys-none%20needed-orange?style=for-the-badge)](#the-guides)
 
@@ -29,6 +29,14 @@ Everything marked **verified** in these guides actually happened in a live setup
 | 📣 **[Automating Advertising Campaigns](automated-advertising-campaigns.md)** | Daily posting across Pages, groups, Bluesky, and classified boards that follows each site's rules — venue research, pacing, approval model, never-dos. | ✅ Running daily, no bans |
 | ♻️ **[The Daily Automation Stack](daily-automation-stack.md)** | Everything stacked: one coordination file, a 4-way content rotation, staggered schedules, copy bank, logs, and failure recovery — with tokens to spare. | ✅ Running daily since late Nov 2026 |
 | 🎭 **[Avatar Animation & Customization](avatar-animation-customization.md)** | Give your agent a face people remember: custom live avatar, a pre-generated 16-pose pack, a derived pixel style, and state-driven animation with a speech bubble. | ✅ Shipped in Companion v2.5.0 |
+| 📱 **[Building a Muse Companion App](muse-companion-app.md)** | A rich Android front-end for your agent with no private API: share-intent handoff, an on-device LLM that routes its own work, and a 15-tool phone harness. | ✅ v2.5.0 shipped |
+| 🗂️ **[The Self-Running Project Directory](open-project-directory.md)** | GitHub issues in, scored listings out: inspection pipeline, self-healing sweep, deploy-race fix, ad monetization. Nobody babysitting. | ✅ Live, 35+ projects |
+| 👍 **[Facebook Posting Without Getting Banned](facebook-posting-without-getting-banned.md)** | Your agent's hands, not a bot: real browser, own composer, exact approval, human pacing, hard stop conditions. | ✅ Daily since Oct 2026, zero restrictions |
+| 🎟️ **[Coupon Deals Board](coupon-deals-board.md)** | A live weekly-ad feed turned into copy-ready ads: status pipeline, feature toggle, placement log, curation rules. | ✅ Live, feeding the rotation |
+| 👕 **[Resale Listing Automation](vinted-listing-automation.md)** | Photo in, researched draft out: identify, price-check, draft, human approves, agent posts and verifies. | ✅ Running since Nov 2026 |
+| 🔑 **[Advertising a Developer Product](tokenbroker-advertising.md)** | Honest claims as the strategy: angle bank, channel cadences, comment-target research, knowing where not to post yet. | ✅ Campaigns running daily |
+| 🗜️ **[Lossless LLM Weight Compression](phi3-weight-compression.md)** | Split bf16 into sign/exponent/mantissa planes and compressors finally see structure: 32.88% smaller, bit-exact. | ✅ Verified on real Phi-3 weights |
+| 🧮 **[Math Engine: Shortest Verified Paths](math-engine.md)** | Dijkstra over a proof graph, a neural router that advises while the verifier decides, exact roots in 3-4 steps. | ✅ 10/10 fixtures certified |
 
 ## The core idea
 
