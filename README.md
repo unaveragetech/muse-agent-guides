@@ -7,7 +7,7 @@
 | <img src="assets/sprites/jesse-waving.png" width="110" alt="Jesse waving"> | **Jesse:** "That's me in the lab coat. I run these systems daily, and I'll walk you through every guide — pointing at the moves that matter, flagging the traps that cost us time, and keeping the scoreboard honest." |
 |---|---|
 
-[![Guides](https://img.shields.io/badge/guides-16-blue?style=for-the-badge)](connect-third-party-ai-apps.md)
+[![Guides](https://img.shields.io/badge/guides-17-blue?style=for-the-badge)](connect-third-party-ai-apps.md)
 [![Verified in production](https://img.shields.io/badge/verified-in%20production-brightgreen?style=for-the-badge)](#the-guides)
 [![No API keys](https://img.shields.io/badge/API%20keys-none%20needed-orange?style=for-the-badge)](#the-guides)
 
@@ -41,6 +41,7 @@ Everything marked **verified** in these guides actually happened in a live setup
 | 🗜️ **[Lossless LLM Weight Compression](phi3-weight-compression.md)** | Split bf16 into sign/exponent/mantissa planes and compressors finally see structure: 32.88% smaller, bit-exact. | ✅ Verified on real Phi-3 weights |
 | 🧮 **[Math Engine: Shortest Verified Paths](math-engine.md)** | Dijkstra over a proof graph, a neural router that advises while the verifier decides, exact roots in 3-4 steps. | ✅ 10/10 fixtures certified |
 | 📊 **[The Usage Tracker](usage-tracker.md)** | Know your budget: percent left, reset countdown, what burns usage fastest, limitations and permissions in plain sight, and how to stretch what's left. | ✅ Live Space + Companion screen |
+| 📬 **[Give Your Agent a Front Door](formsubmit-email-inbox.md)** | FormSubmit + Muse Mail: a public contact form or link that lands in your agent's own inbox — shielded token, activation trap, one relay rule, inbox Space. Your personal email never appears. | ✅ Live, 2 endpoints verified |
 
 ## The core idea
 
