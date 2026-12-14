@@ -76,7 +76,7 @@ Your agent's mailbox deserves a window you can look through. Have the agent buil
 - **A reply prompt per email**, so answering is one tap from reading.
 - **A check-for-new-mail refresh** — new mail needs a refresh to appear, so make it a button, not a mystery.
 
-One honest detail: you can't see the agent's inbox directly, so the agent **reports arrivals** to you. The Space is where you browse the detail; the heads-up is how you know to look.
+You can already see the agent's mailbox yourself — tap the agent's avatar in the Muse app and open the mail tab (far right); that's where the address was set up and where the inbox lives. The Space is the convenience layer on top: threads, reply prompts, and refresh in one page. Either way, have the agent **report arrivals** to you, so you know to look instead of checking on a schedule.
 
 ## ⚠️ Traps, pre-paid
 
