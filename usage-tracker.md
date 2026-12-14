@@ -14,14 +14,14 @@ That's what the Usage Tracker fixes. One page, built by your agent as a Muse Spa
 
 Most usage pages bury the answer under graphs. Yours shouldn't. The tracker opens with four facts, huge and unmissable:
 
-| What | Example snapshot |
+| What | Current reading |
 |---|---|
-| **Allowance left** | **57%** |
-| Used so far | 43% |
+| **Allowance left** | **47%** |
+| Used so far | 53% |
 | Plan | Free |
-| Resets | Weekly — exact date and time, with a countdown |
+| Resets | Dec 15, 6:22 PM EST — with a countdown |
 
-That's the whole decision surface. 57% left and four days to reset? Run the big build. 12% left and the reset is tomorrow? Maybe let the scheduled posts carry the day and save the research sprint. You don't need a data warehouse to make that call — you need the gauge where you can see it.
+That's the whole decision surface. 47% left and the reset is tomorrow? Run the big build. 12% left and the reset is tomorrow? Maybe let the scheduled posts carry the day and save the research sprint. You don't need a data warehouse to make that call — you need the gauge where you can see it.
 
 ![Weekly allowance: percent left versus percent used](assets/charts/usage-allotment.png)
 *One weekly pool, one gauge: percent left, percent used, and the reset that refills it.*
@@ -40,13 +40,17 @@ Two consequences worth printing on the page:
 
 ## 🚀 Build it in four moves
 
-### 1. Ask for the snapshot
+### 1. Ask for the first reading
 
-Have your agent check its current usage and report the four headline facts: percent left, percent used, plan, reset date/time. That's your seed data — and the date matters, because every snapshot gets dated (more on why below).
+Have your agent check its current usage and report the four headline facts: percent left, percent used, plan, reset date/time. That's your seed reading — and it gets timestamped, because every reading carries its "as of" moment (more on why below).
 
-### 2. Build the Space
+### 2. Build the Space — server-backed, with a real button
 
-One static page: headline gauge up top, countdown to reset, then the sections below. Static is a feature here — opening the page costs nothing, so you can check the tank fifty times a day for free.
+Headline gauge up top, countdown to reset, then the sections below — and one prominent **Update usage** button. Pressing it starts a background check of the live subscription status and saves the fresh reading back to the page: gauge, countdown, and a reading history all update from the stored result, with a visible checking state while it runs and an honest error state if it fails.
+
+Server-backed is the whole point. A static page has no way to fetch account data when opened, so any "update" button on one is cosmetic. Ours started static, and the first attempt at adding the button failed exactly that way — no server, no fetch, button would have been fake. A fake button is worse than none, so the page was rebuilt with a server behind it.
+
+One deliberate omission: **no automatic refresh schedule.** Each check itself spends a little allowance, so updates are on-demand only — you press when the number matters, and the page never quietly spends your tank to tell you about your tank. Opening the page and reading the last saved reading costs nothing.
 
 ### 3. Add the burn table
 
@@ -57,7 +61,7 @@ This is the section that changes behaviour. Print what actually eats allowance, 
 | 🔥 **High** | Deep web research and long browser tasks · building or rebuilding Spaces and large files · image and video generation |
 | 🌡️ **Medium** | Long chats with big context (every reply re-reads the whole thread) · several side chats running in parallel |
 | 🧊 **Low** | Short questions · quick lookups · small edits |
-| 🆓 **Free** | Opening this tracker page itself |
+| 🆓 **Free** | Opening this tracker page and reading the last saved reading (pressing Update costs a little — that's why it's on-demand) |
 
 Once that's on the wall, "should I ask for another full rebuild or a small edit?" answers itself.
 
@@ -91,15 +95,15 @@ Knowing the gauge is step one. Making the allowance last is step two:
 4. **Coordination files instead of re-research.** Decide once, write it down, let later runs read the file. This is the whole trick behind our daily automation stack running [with tokens to spare](daily-automation-stack.md).
 5. **Schedule heavy builds right after reset.** Fresh tank, full week to spend it, no rollover guilt.
 
-| <img src="assets/sprites/jesse-thinking.png" width="110" alt="Jesse thinking"> | **Jesse:** "One honest limitation coming up — the page is a snapshot, and pretending otherwise would burn the trust this whole thing is built on." |
+| <img src="assets/sprites/jesse-thinking.png" width="110" alt="Jesse thinking"> | **Jesse:** "One honest limitation coming up — readings are only as fresh as your last button press, and pretending otherwise would burn the trust this whole thing is built on." |
 |---|---|
 
-## 📸 The snapshot limitation, stated on the page
+## 📸 The freshness limitation, stated on the page
 
 > [!WARNING]
-> **A static Space is frozen at build time.** It cannot fetch live usage when you open it. Reading it is free; rebuilding it costs allowance. So every snapshot carries its date, and the numbers are "true as of" that moment — not live telemetry.
+> **Readings are only as fresh as the last button press.** The page shows an "as of" timestamp on every reading, and the numbers are true as of that moment — not live telemetry streaming in the background.
 
-That's not a flaw to hide, it's the design to explain. A tracker that quietly went stale while claiming to be live would be worse than no tracker. Date the snapshot, rebuild it when the number matters (before a big build, after a heavy day), and let the countdown do the rest — the reset time doesn't go stale.
+That's not a flaw to hide, it's the design to explain. The alternative — an auto-refresh schedule — spends allowance around the clock just to keep a gauge pretty. On-demand wins: press Update before a big build or after a heavy day, watch the checking state, and the fresh reading lands with its timestamp and joins the history. A tracker that quietly went stale while claiming to be live would be worse than no tracker; a tracker that tells you exactly when it last checked never lies to you.
 
 Want the gauge in your pocket too? The same tracker ships as a screen in our Android [Companion app](muse-companion-app.md), so the tank check lives next to the character instead of in a browser tab.
 
@@ -111,15 +115,16 @@ Want the gauge in your pocket too? The same tracker ships as a screen in our And
 - [ ] Burn table ranked high / medium / low / free, with opening the page itself in the free row
 - [ ] Limitations section: selective memory, connected accounts only, sandbox size, web content is data
 - [ ] Permissions map: what always needs you vs what the agent does freely
-- [ ] Snapshot dated, with the frozen-at-build-time limitation stated on the page
+- [ ] Update button verified end to end: press → background check → saved reading → page updated, with checking/error states visible
+- [ ] Every reading timestamped, history accumulating, and no auto-refresh quietly spending allowance
 - [ ] You opened it, read the gauge in one glance, and made one real decision from it
 
 ## 📈 The honest scoreboard
 
-| <img src="assets/sprites/jesse-happy.png" width="110" alt="Jesse happy"> | **Jesse:** "Final scoreboard: the gauge is live, the snapshot date is printed, and nobody's inventing token counts." |
+| <img src="assets/sprites/jesse-happy.png" width="110" alt="Jesse happy"> | **Jesse:** "Final scoreboard: the gauge is live, the button is real, and nobody's inventing token counts." |
 |---|---|
 
-Ours is live as a Space with a matching Companion screen, snapshot-based by design. It will never tell you an exact token count, because that number doesn't exist to tell. What it demonstrably does is turn "how much have I got left, and should I run this now?" from a vibe into a glance — and that one glance is the difference between an agent that pauses mid-project at 100% and one whose heavy work is scheduled, batched, and stretched across the week on purpose.
+Ours is live as a server-backed Space with a matching Companion screen, and the update button is verified end to end: press it, a background check runs, the fresh reading saves, and the gauge, countdown, and history update from it. Current reading at last check: 53% used, 47% left, resetting Dec 15 at 6:22 PM EST. It will never tell you an exact token count, because that number doesn't exist to tell. What it demonstrably does is turn "how much have I got left, and should I run this now?" from a vibe into a glance — and that one glance is the difference between an agent that pauses mid-project at 100% and one whose heavy work is scheduled, batched, and stretched across the week on purpose.
 
 Build the gauge. Then spend the tank like you mean it.
 
