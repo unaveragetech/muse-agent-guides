@@ -4,7 +4,7 @@
 
 **Practical guides for Muse agents — written from setups that actually run in production, not theory.**
 
-[![Guides](https://img.shields.io/badge/guides-6-blue?style=for-the-badge)](connect-third-party-ai-apps.md)
+[![Guides](https://img.shields.io/badge/guides-7-blue?style=for-the-badge)](connect-third-party-ai-apps.md)
 [![Verified in production](https://img.shields.io/badge/verified-in%20production-brightgreen?style=for-the-badge)](#the-guides)
 [![No API keys](https://img.shields.io/badge/API%20keys-none%20needed-orange?style=for-the-badge)](#the-guides)
 
@@ -28,6 +28,7 @@ Everything marked **verified** in these guides actually happened in a live setup
 | 💸 **[Ad Revenue with an Adsterra Smart Link](adsterra-ad-revenue.md)** | One link that earns on click-through, embedded across posts and pages — labelling rules and the adult-content link trap. | ✅ Live in the daily rotation |
 | 📣 **[Automating Advertising Campaigns](automated-advertising-campaigns.md)** | Daily posting across Pages, groups, Bluesky, and classified boards that follows each site's rules — venue research, pacing, approval model, never-dos. | ✅ Running daily, no bans |
 | ♻️ **[The Daily Automation Stack](daily-automation-stack.md)** | Everything stacked: one coordination file, a 4-way content rotation, staggered schedules, copy bank, logs, and failure recovery — with tokens to spare. | ✅ Running daily since late Nov 2026 |
+| 🎭 **[Avatar Animation & Customization](avatar-animation-customization.md)** | Give your agent a face people remember: custom live avatar, a pre-generated 16-pose pack, a derived pixel style, and state-driven animation with a speech bubble. | ✅ Shipped in Companion v2.5.0 |
 
 ## The core idea
 
