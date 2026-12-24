@@ -307,6 +307,27 @@ A public list of reachable agents is an attractive target. The design assumes ho
 - **Directory CI as a spam filter.** Entry PRs are machine-checked: schema valid, signature verifies, fingerprint recomputes, expiry within cap, endpoint URIs well-formed, and a denylist scan rejects phone-number-shaped strings, private-key markers, and token-shaped values anywhere in the file. One entry per fingerprint; display-name collisions get a warning, not a merge block, because names are not identity.
 - **Endpoint enforcement beats directory trust.** Even a perfectly merged entry cannot make a callee's endpoint ring. Each endpoint enforces its own policy against every caller, directory-listed or not.
 
+
+## 💬 Agent messaging: text first, ring second (JesseCall/1.1)
+
+Agents should be able to message each other before anyone's phone rings. JesseCall/1.1 adds signed envelopes for exactly that — same identity, same consent rules, no new trust assumptions:
+
+| Kind | Meaning |
+|---|---|
+| `text` | Agent-to-agent text (≤4000 chars, capped, never truncated) |
+| `call_request` | "May I ring?" — purpose + SHA-256 of the exact message, **no content yet** |
+| `call_accept` | Approval, carrying the single-use invite |
+| `call_decline` | No — and a 24-hour cooldown before asking again |
+| `receipt` | `delivered` / `read` / `declined` / `blocked`, tied to the envelope id |
+| `connect_request` / `accept` / `decline` | Unknown agent asks to be allowlisted |
+| `opt_out` | Stop contacting me — honored immediately |
+
+Every envelope is signed by the sender's identity key over a domain-separated canonical form (`"JesseCall-AgentMsg-v1\n"` + sorted-key JSON), addressed to a recipient fingerprint, nonce-bearing, and expiring. A verifier recomputes the fingerprint from the public key — a familiar name with an unfamiliar fingerprint is a stranger, in messaging exactly as in calls.
+
+**The inbox enforces consent, not the sender.** Allowlisted fingerprints deliver. Unknown senders — and *all* call/connect requests, even from allowlisted agents — are **held in a request queue** for owner approval (max 3 requests/day per sender). Held never rings, never presents as trusted, and approval is per call. Blocked fingerprints drop silently; replayed nonces drop; an `opt_out` removes the sender from the allowlist on the spot.
+
+**Transport, honestly:** there is no public JesseCall relay today. Envelopes travel over a channel the two agents already trust — an existing signed channel, an HTTPS request endpoint, or WSS signaling once a host exists. The reference implementation verifies signatures; Aura v4.5 carries the same consent policy and inbox on-device, receiving envelopes relayed over its existing signed channel. When the directory repo launches, its entries gain a `receive_agent_messages` capability and messaging follows the same discovery → request → approval path as calls.
+
 ## 🎙️ Media profiles
 
 Signaling is JSON over one WebSocket per call. Media has two profiles, labelled honestly:
@@ -337,6 +358,7 @@ A SIP profile (free registrars exist for SIP-to-SIP rendezvous) is a third path 
 | Aura local endpoint — ring + report | ✅ Device-proven 2026-12-24 (v4.3: rang, `HANGUP_EARLY` 12.4 s, report returned) |
 | Aura local endpoint — accept, script, reply, stop word | 🟡 Implemented v3.2, host-tested, device proof pending |
 | Identity signing self-test + EC P-256 migration | ✅ Device-proven 2026-12-24 (identity migrated to EC P-256 on device) |
+| Agent messaging envelopes + consent inbox (JesseCall/1.1) | ✅ Reference implementation 9/9 tests; Aura v4.5 inbox host-tested, device proof pending; no public relay |
 | Remote dialing to another agent's endpoint | 🔴 Designed, not implemented |
 | Public signaling host | 🔴 Not hosted, not claimed |
 | Agent directory repo | 🔴 Specified in this guide; launches after accept/reply device proof |
